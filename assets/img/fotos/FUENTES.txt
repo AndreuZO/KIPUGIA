@@ -1,0 +1,18 @@
+Fotos de Unsplash (licencia Unsplash: uso comercial permitido, sin atribución obligatoria).
+Origen: https://images.unsplash.com/photo-<id>
+
+importadoras-y-distribuidoras    1553413077-190dd305871c
+restaurantes-y-dark-kitchens     1622021142947-da7dedc7c39a
+gimnasios-y-centros-deportivos   1623874514711-0f321325f318
+bares-y-entretenimiento          1647776112336-72f4c30fafc1
+peluquerias-y-centros-esteticos  1605497788044-5a32c7078486
+notarias-y-estudios              1681505504714-4ded1bc247e7
+clinicas-y-veterinarias          1657470179447-0f5aa16daa91
+colegios-e-institutos            1758270705518-b61b40527e76
+talleres-y-flotas                1771340012319-0b4fca008b54
+corporativos-y-leasing-ti        1690378820474-b468b8ee64d3
+software-logistico               1781559818983-c32838ee3d55
+automatizacion-ia                1512428559087-560fa5ceab42
+consultoria                      1581091870598-36ce9bad5c77
+soporte-ti                       1702478475268-aa8ef54c084e
+nosotros                         1551434678-e076c223a692

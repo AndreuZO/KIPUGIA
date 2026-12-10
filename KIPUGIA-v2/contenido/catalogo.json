@@ -1,0 +1,462 @@
+{
+  "source": "Catalogo_Soluciones_KIPUGIA.docx",
+  "market": "Lima, Perú",
+  "contact": {
+    "whatsapp": "+51 961 811 915",
+    "diagnosis_minutes": 20
+  },
+  "lines": [
+    {
+      "id": "software-logistico",
+      "title": "Software logístico",
+      "short": "Inventario y despacho",
+      "description": "Inventario, ubicaciones, picking y despacho con trazabilidad por códigos de barras o QR.",
+      "output": "WMS, app de almacén y guías electrónicas SUNAT."
+    },
+    {
+      "id": "automatizacion-ia",
+      "title": "Automatización e inteligencia artificial",
+      "short": "Agentes y flujos",
+      "description": "Agentes de IA en WhatsApp, automatización entre sistemas y reportes automáticos.",
+      "output": "Bots de ventas, cobranza y soporte conectados a tu POS, ERP o planillas."
+    },
+    {
+      "id": "consultoria",
+      "title": "Consultoría de procesos",
+      "short": "Procesos e indicadores",
+      "description": "Medimos el cuello de botella y priorizamos los cambios que se pueden medir en la operación.",
+      "output": "Diagnóstico, procedimientos y tablero de indicadores."
+    },
+    {
+      "id": "soporte-ti",
+      "title": "Soporte tecnológico y gestión de activos TI",
+      "short": "Equipos y mesa de ayuda",
+      "description": "Mesa de ayuda, redes, hardware logístico y cierre ordenado de equipos en leasing.",
+      "output": "Inventario de activos, lectores, impresoras y borrado certificado cuando corresponda."
+    }
+  ],
+  "industries": [
+    {
+      "slug": "importadoras-y-distribuidoras",
+      "visual": {
+        "title": "Lectura de inventario en almacén",
+        "alt": "Estanterías de un almacén WMS conectadas a un lector móvil de códigos de barras."
+      },
+      "label": "Distribución mayorista",
+      "title": "Importadoras y Distribuidoras Mayoristas",
+      "summary": "Inventario, picking y guías electrónicas desde la recepción hasta la entrega.",
+      "problem": "El kardex vive en Excel, el stock del sistema no coincide con el pasillo y el picking se hace de memoria. Las guías SUNAT se rehacen a mano al final del día, los lotes vencen en anaquel y cada diferencia de inventario se descubre cuando el cliente ya reclamó.",
+      "solutions": [
+        "WMS con ubicaciones, lotes y alertas de stock mínimo, más app de recepción, conteo y picking por código de barras o QR.",
+        "Emisión de guías de remisión electrónicas conectada a SUNAT y confirmación de entrega con foto y firma desde el celular.",
+        "Copiloto de IA por WhatsApp para consultar stock y pedidos, e impresora térmica y lector inalámbrico en almacén."
+      ],
+      "targets": [
+        {
+          "value": "−45%",
+          "indicator": "tiempo de armado y despacho de pedidos"
+        },
+        {
+          "value": "−30%",
+          "indicator": "mermas por vencimiento o stock fantasma"
+        },
+        {
+          "value": "< 2 min",
+          "indicator": "para emitir cada guía electrónica"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "software-logistico",
+        "automatizacion-ia",
+        "soporte-ti"
+      ],
+      "integrations": [
+        "sunat",
+        "whatsapp",
+        "equipos"
+      ]
+    },
+    {
+      "slug": "restaurantes-y-dark-kitchens",
+      "visual": {
+        "title": "Comandas de caja a cocina",
+        "alt": "Pantalla de comandas conectada a un ticket de cocina junto a una bandeja de servicio."
+      },
+      "label": "Gastronomía",
+      "title": "Restaurantes, Pollerías y Dark Kitchens",
+      "summary": "Comandas, recetas, caja y delivery conectados en la misma operación.",
+      "problem": "La comanda se pierde entre cocina y salón, las recetas no descuentan insumos y la merma del pollo, el aceite o el gaseo se ve recién en el cierre. Delivery, caja y SUNAT no conversan: el cuadre ocupa la madrugada y el mozo no sabe qué plato conviene empujar.",
+      "solutions": [
+        "POS con recetas y descuento automático de insumos, comandas a cocina y cierre de caja en un solo corte.",
+        "Bot de WhatsApp con IA que toma pedidos, sugiere combos y confirma delivery sin pasar por el teléfono del dueño.",
+        "Facturación electrónica SUNAT y tablero diario de food cost, plato más rentable y merma por insumo."
+      ],
+      "targets": [
+        {
+          "value": "−28%",
+          "indicator": "merma de insumos sobre venta"
+        },
+        {
+          "value": "+15%",
+          "indicator": "ticket promedio por combo sugerido"
+        },
+        {
+          "value": "−70%",
+          "indicator": "tiempo de cierre y cuadre de caja"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "automatizacion-ia",
+        "software-logistico"
+      ],
+      "integrations": [
+        "pos",
+        "whatsapp",
+        "sunat"
+      ]
+    },
+    {
+      "slug": "gimnasios-y-centros-deportivos",
+      "visual": {
+        "title": "Ingreso con código QR",
+        "alt": "Un teléfono muestra el código QR que habilita el control de acceso del gimnasio."
+      },
+      "label": "Deporte y membresías",
+      "title": "Gimnasios, Centros Deportivos y Academias",
+      "summary": "Membresías, acceso por QR y cobros vinculados a la asistencia.",
+      "problem": "La recepción persigue mensualidades vencidas por WhatsApp personal, el aforo se anota en un cuaderno y las clases grupales se llenan de inasistencias. Nadie ve, en un solo número, cuántos socios se van este mes ni quién está por congelar.",
+      "solutions": [
+        "Membresías, control de acceso por QR y agenda de clases con cupo real, conectadas a la caja.",
+        "Cobranza automática por WhatsApp: aviso antes del vencimiento, enlace de pago y corte de morosos cada mañana.",
+        "Tablero de retención, asistencia y ingresos recurrentes para la gerencia del local."
+      ],
+      "targets": [
+        {
+          "value": "−50%",
+          "indicator": "morosidad de mensualidades"
+        },
+        {
+          "value": "−35%",
+          "indicator": "tiempo de la recepción en caja y acceso"
+        },
+        {
+          "value": "+20%",
+          "indicator": "renovaciones frente a la operación manual"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "automatizacion-ia",
+        "consultoria"
+      ],
+      "integrations": [
+        "pos",
+        "whatsapp",
+        "equipos"
+      ]
+    },
+    {
+      "slug": "bares-y-entretenimiento",
+      "visual": {
+        "title": "Inventario de barra y control de aforo",
+        "alt": "Estante de botellas conectado a un panel de reservas y aforo con acceso por QR."
+      },
+      "label": "Entretenimiento",
+      "title": "Discotecas, Bares y Centros de Entretenimiento",
+      "summary": "Control de barra, reservas y aforo con un corte por turno.",
+      "problem": "La barra no sabe cuántas botellas salieron, las mesas VIP se reservan por chat suelto y el corte de caja no cuadra con el inventario. En puerta se forma cola mientras adentro hay mesas vacías en la hora valle.",
+      "solutions": [
+        "POS de barra con recetas de tragos, descuento de botellas y corte de turno por bartender.",
+        "Reservas y lista de puerta por WhatsApp con IA, QR de acceso y control de aforo en tiempo real.",
+        "Comprobantes electrónicos y reporte de merma, ocupación y ticket por noche, listo antes de cerrar."
+      ],
+      "targets": [
+        {
+          "value": "−30%",
+          "indicator": "merma de barra por noche"
+        },
+        {
+          "value": "+25%",
+          "indicator": "ocupación de mesas en hora valle"
+        },
+        {
+          "value": "12 min",
+          "indicator": "corte de caja, de horas a minutos"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "automatizacion-ia",
+        "software-logistico"
+      ],
+      "integrations": [
+        "pos",
+        "whatsapp",
+        "sunat",
+        "equipos"
+      ]
+    },
+    {
+      "slug": "peluquerias-y-centros-esteticos",
+      "visual": {
+        "title": "Agenda con confirmación de citas",
+        "alt": "Calendario de citas con distintos horarios y un teléfono que muestra la confirmación."
+      },
+      "label": "Belleza y bienestar",
+      "title": "Peluquerías, Barberías y Centros Estéticos",
+      "summary": "Agenda, caja y comisiones con recordatorios y lista de espera.",
+      "problem": "La agenda vive en el WhatsApp de la recepcionista, el cliente no llega y el hueco no se rellena. Las comisiones se calculan en una hoja al final de la semana y el retail (tintes, serum, cera) se agota sin que nadie lo note.",
+      "solutions": [
+        "Agenda en línea con recordatorio automático y lista de espera que ofrece el hueco al siguiente cliente.",
+        "Ficha del cliente, comisiones por servicio y caja diaria, sin rehacer la planilla del estilista.",
+        "Inventario de retail y bot de WhatsApp que confirma citas, reprogramaciones y recompra de producto."
+      ],
+      "targets": [
+        {
+          "value": "−40%",
+          "indicator": "inasistencias a la cita reservada"
+        },
+        {
+          "value": "+22%",
+          "indicator": "venta de retail por cliente atendido"
+        },
+        {
+          "value": "Mismo día",
+          "indicator": "comisiones calculadas, sin planilla manual"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "automatizacion-ia",
+        "consultoria"
+      ],
+      "integrations": [
+        "whatsapp"
+      ]
+    },
+    {
+      "slug": "notarias-y-estudios",
+      "visual": {
+        "title": "Expediente digital y alertas de plazos",
+        "alt": "Carpetas de un expediente digital conectadas al seguimiento de sus plazos."
+      },
+      "label": "Servicios profesionales",
+      "title": "Notarías, Estudios Jurídicos y Contables",
+      "summary": "Expedientes, plazos y honorarios en un flujo común.",
+      "problem": "El expediente está en una carpeta, en un correo o en el escritorio de alguien que salió. Los plazos se siguen de memoria, el cliente llama para preguntar «¿en qué va lo mío?» y los honorarios se cobran semanas después de entregar el trabajo.",
+      "solutions": [
+        "Expediente digital con responsable, estado y documentos en un solo repositorio, buscable en segundos.",
+        "Alertas de plazos y bot de WhatsApp que informa el estado al cliente sin interrumpir al abogado o al contador.",
+        "Honorarios, anticipos y facturación electrónica SUNAT ligados al expediente, con recordatorio de saldo."
+      ],
+      "targets": [
+        {
+          "value": "−60%",
+          "indicator": "tiempo buscando expedientes y versiones"
+        },
+        {
+          "value": "−30%",
+          "indicator": "días del ciclo de cobranza de honorarios"
+        },
+        {
+          "value": "0",
+          "indicator": "plazos vencidos por olvido del calendario"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "automatizacion-ia",
+        "consultoria"
+      ],
+      "integrations": [
+        "whatsapp",
+        "sunat"
+      ]
+    },
+    {
+      "slug": "clinicas-y-veterinarias",
+      "visual": {
+        "title": "Historia clínica y agenda por profesional",
+        "alt": "Una ficha clínica digital conectada a una agenda de atención con una cita confirmada."
+      },
+      "label": "Salud",
+      "title": "Clínicas Dentales, Policlínicos y Veterinarias",
+      "summary": "Agenda por profesional, presupuestos e inventario de insumos.",
+      "problem": "La silla o el consultorio queda vacío por un paciente que no avisó, la historia clínica está en papel y el presupuesto se manda por WhatsApp sin seguimiento. Los insumos clínicos se acaban a mitad de procedimiento y la facturación se deja para el fin de semana.",
+      "solutions": [
+        "Agenda por profesional con recordatorio, confirmación y relleno de huecos, más historia clínica digital.",
+        "Presupuestos con seguimiento por WhatsApp e IA, y cobranza del saldo antes de la siguiente cita.",
+        "Inventario de insumos por procedimiento y comprobantes electrónicos SUNAT emitidos en recepción."
+      ],
+      "targets": [
+        {
+          "value": "−35%",
+          "indicator": "huecos de agenda no rellenados"
+        },
+        {
+          "value": "+20%",
+          "indicator": "presupuestos que se convierten en cita"
+        },
+        {
+          "value": "−25%",
+          "indicator": "quiebres y merma de insumos clínicos"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "automatizacion-ia",
+        "consultoria"
+      ],
+      "integrations": [
+        "whatsapp",
+        "sunat"
+      ]
+    },
+    {
+      "slug": "colegios-e-institutos",
+      "visual": {
+        "title": "Matrícula en línea y portal de familias",
+        "alt": "Portal de familias conectado a un formulario de matrícula con pasos marcados."
+      },
+      "label": "Educación",
+      "title": "Colegios Privados, Institutos y Centros de Capacitación",
+      "summary": "Matrículas, pensiones y atención a familias en línea.",
+      "problem": "La pensión se cobra persiguiendo a cada familia, las notas viven en Excel y secretaría responde las mismas preguntas todo el día. La matrícula sigue siendo una cola presencial con papeles que ya estaban en el sistema del año pasado.",
+      "solutions": [
+        "Portal de familias: pensiones, boletas, asistencia y comunicados, con cobranza automática por WhatsApp.",
+        "Matrícula en línea y bot que responde vacantes, cronograma y requisitos sin ocupar a secretaría.",
+        "Tablero de morosidad, ocupación de aulas y asistencia para dirección, con comprobantes SUNAT."
+      ],
+      "targets": [
+        {
+          "value": "−40%",
+          "indicator": "morosidad de pensiones al día 15"
+        },
+        {
+          "value": "−65%",
+          "indicator": "consultas repetitivas a secretaría"
+        },
+        {
+          "value": "100%",
+          "indicator": "matrícula digital, sin cola de papeles"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "automatizacion-ia",
+        "consultoria"
+      ],
+      "integrations": [
+        "whatsapp",
+        "sunat"
+      ]
+    },
+    {
+      "slug": "talleres-y-flotas",
+      "visual": {
+        "title": "Orden digital y control de repuestos",
+        "alt": "Vista superior de un vehículo en el taller conectada a una orden digital de trabajo y repuestos."
+      },
+      "label": "Automotriz y flotas",
+      "title": "Talleres Automotrices, Flotas y Servicios Técnicos",
+      "summary": "Órdenes de trabajo, repuestos y mantenimiento con seguimiento.",
+      "problem": "La orden de trabajo está en una hoja que se mancha de grasa, el repuesto se busca dos veces y el cliente llama para saber si el auto ya sale. La cotización demora horas, la flota no tiene su próximo mantenimiento y la factura no coincide con lo que se cambió.",
+      "solutions": [
+        "Orden de trabajo digital con fotos, repuestos y estado visible para patio, almacén y recepción.",
+        "Cotización y avisos al cliente por WhatsApp con IA, más recordatorio de mantenimiento por kilometraje o fecha.",
+        "Kardex de repuestos, integración al POS y comprobante electrónico SUNAT al entregar la unidad."
+      ],
+      "targets": [
+        {
+          "value": "−40%",
+          "indicator": "tiempo desde el ingreso hasta la cotización"
+        },
+        {
+          "value": "+18%",
+          "indicator": "venta de repuestos por orden cerrada"
+        },
+        {
+          "value": "90%",
+          "indicator": "órdenes con estado visible para el cliente"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "software-logistico",
+        "automatizacion-ia"
+      ],
+      "integrations": [
+        "pos",
+        "whatsapp",
+        "sunat"
+      ]
+    },
+    {
+      "slug": "corporativos-y-leasing-ti",
+      "visual": {
+        "title": "Inventario ITAM y retorno de equipos",
+        "alt": "Portátil con un inventario ITAM conectado a un registro de retorno auditado."
+      },
+      "label": "Activos y leasing TI",
+      "title": "Empresas Corporativas y Arrendadoras de Equipos (Leasing TI)",
+      "summary": "Inventario, mesa de ayuda y devoluciones de equipos con trazabilidad.",
+      "problem": "Nadie sabe con certeza qué laptop está en qué sede ni quién la tiene. Al terminar el leasing, el equipo vuelve sin inventario, sin respaldo y sin borrado: el riesgo queda en el disco y la auditoría se arma en Excel la noche anterior.",
+      "solutions": [
+        "Inventario de activos (ITAM) con responsable, sede, serie y estado, actualizado en cada movimiento.",
+        "Mesa de ayuda remota y en sitio, más logística inversa: recojo, embalaje y retorno auditado al cierre del contrato.",
+        "Respaldo previo y borrado certificado del disco antes de devolver, revender o reasignar el equipo."
+      ],
+      "targets": [
+        {
+          "value": "100%",
+          "indicator": "equipos con custodio y sede asignados"
+        },
+        {
+          "value": "−55%",
+          "indicator": "tiempo del inventario físico de activos"
+        },
+        {
+          "value": "100%",
+          "indicator": "devoluciones con borrado certificado"
+        }
+      ],
+      "target_note": "Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.",
+      "related": [
+        "soporte-ti",
+        "consultoria"
+      ],
+      "integrations": [
+        "equipos"
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "id": "sunat",
+      "title": "SUNAT",
+      "description": "Facturación electrónica y guías de remisión conectadas al flujo de atención o despacho."
+    },
+    {
+      "id": "whatsapp",
+      "title": "WhatsApp",
+      "description": "Pedidos, citas, cobranza y soporte mediante agentes y mensajes según el proceso."
+    },
+    {
+      "id": "pos",
+      "title": "POS",
+      "description": "Caja, inventario y operaciones de venta con información compartida."
+    },
+    {
+      "id": "erp",
+      "title": "ERP y planillas",
+      "description": "Intercambio de datos y automatización de reportes entre los sistemas que usa tu equipo."
+    },
+    {
+      "id": "equipos",
+      "title": "Equipos de operación",
+      "description": "Códigos QR, lectores, impresoras térmicas y equipos según la necesidad operativa."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <meta name="theme-color" content="$brand_color">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <link rel="icon" href="${root}assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="${root}assets/fonts/sora.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="${root}assets/css/tokens.css">
+  <link rel="stylesheet" href="${root}assets/css/base.css">
+  <link rel="stylesheet" href="${root}assets/css/componentes.css">
+  <link rel="stylesheet" href="${root}assets/css/secciones.css">
+  <link rel="stylesheet" href="${root}assets/css/industrias.css">
+  <link rel="stylesheet" href="${root}assets/css/corporativo.css">
+  <link rel="stylesheet" href="${root}assets/css/movimiento.css">
+  <script src="${root}assets/js/navegacion.js" defer></script>
+$page_assets  <script src="${root}assets/js/movimiento.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="header dark">
+    <div class="wrap header__inner">
+      <a class="logo header__brand" href="${root}index.html" aria-label="KIPUGIA, inicio">
+        <img src="${root}assets/img/logo-kipugia-blanco.png" width="166" height="55" alt="">
+        <span class="header__slogan">$slogan</span>
+      </a>
+      <nav class="primary-nav" aria-label="Principal">$navigation</nav>
+      <a class="nav-cta header__contact" href="${root}index.html#contacto">Contacto <span class="nav-arrow" aria-hidden="true"></span></a>
+      <details class="mobile-nav">
+        <summary>Menú</summary>
+        <nav aria-label="Principal en móvil">$navigation
+          <a class="nav-cta" href="${root}index.html#contacto">Contacto</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+$content
+  </main>
+$footer
+</body>
+</html>

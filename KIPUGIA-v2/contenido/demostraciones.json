@@ -1,0 +1,137 @@
+[
+  {
+    "id": "wms",
+    "tab": "WMS",
+    "title": "Del ingreso al despacho",
+    "industry": "importadoras-y-distribuidoras",
+    "industry_text": "Ver ficha de distribución mayorista",
+    "reference": "LT-DEMO-024",
+    "stages": [
+      {
+        "label": "Recepción",
+        "title": "Recibir el lote",
+        "description": "El almacén comprueba el ingreso y reserva una ubicación para los artículos recibidos.",
+        "status": "Ingreso pendiente",
+        "action": "Registrar recepción",
+        "fields": [["Artículo", "Kit de embalaje ficticio"], ["Cantidad", "12 unidades"], ["Ubicación prevista", "Pasillo A · estante 03"]],
+        "visual": "Etiqueta pendiente de lectura"
+      },
+      {
+        "label": "Identificación",
+        "title": "Identificar por código de barras",
+        "description": "El lector simulado vincula la etiqueta del lote con el artículo y su ubicación.",
+        "status": "Recepción registrada",
+        "action": "Simular lectura",
+        "fields": [["Lote recibido", "LT-DEMO-024"], ["Ubicación asignada", "A-03"], ["Código de barras", "DEMO-BC-1042"]],
+        "visual": "Etiqueta lista para escanear"
+      },
+      {
+        "label": "Picking",
+        "title": "Preparar el pedido",
+        "description": "Con el lote identificado, el sistema indica dónde recoger las 12 unidades del pedido de prueba.",
+        "status": "Código validado",
+        "action": "Confirmar picking",
+        "fields": [["Pedido", "PED-DEMO-016"], ["Recoger en", "A-03"], ["Unidades solicitadas", "12"]],
+        "visual": "Ubicación de recogida"
+      },
+      {
+        "label": "Despacho",
+        "title": "Revisar la salida",
+        "description": "El pedido quedó preparado. Confirma el despacho para registrar la salida y ver la guía de ejemplo.",
+        "status": "Picking confirmado",
+        "action": "Confirmar despacho",
+        "fields": [["Pedido preparado", "PED-DEMO-016"], ["Unidades verificadas", "12 de 12"], ["Salida", "Pendiente de confirmación"]],
+        "visual": "Pedido listo para salida"
+      },
+      {
+        "title": "Despacho registrado",
+        "description": "Las 12 unidades salieron del inventario de prueba y quedó un registro de la operación.",
+        "status": "Simulación completada",
+        "fields": [["Pedido", "PED-DEMO-016"], ["Guía simulada", "GUIA-DEMO-006"], ["Unidades despachadas", "12 de 12"]],
+        "visual": "Salida confirmada"
+      }
+    ]
+  },
+  {
+    "id": "ia",
+    "tab": "Automatización e IA",
+    "title": "De una consulta a una respuesta",
+    "industry": "gimnasios-y-centros-deportivos",
+    "industry_text": "Ver ficha de deporte y membresías",
+    "reference": "CHAT-DEMO-031",
+    "stages": [
+      {
+        "label": "Solicitud",
+        "title": "Recibir la consulta",
+        "description": "Una persona ficticia consulta por WhatsApp el importe y la fecha de su próxima cuota.",
+        "status": "Canal de práctica",
+        "action": "Simular recepción",
+        "fields": [["Canal", "WhatsApp simulado"], ["Contacto", "Cliente de prueba"], ["Solicitud", "Pendiente de ingreso"]],
+        "message": "Hola, ¿cuánto debo por mi membresía y cuándo vence?"
+      },
+      {
+        "label": "Procesamiento",
+        "title": "Interpretar la solicitud",
+        "description": "El agente de ejemplo detecta el motivo y busca datos en un registro ficticio de membresías.",
+        "status": "Solicitud recibida",
+        "action": "Procesar solicitud",
+        "fields": [["Intención", "Consulta de cuota"], ["Búsqueda", "Registro ficticio de membresías"], ["Proceso", "Preparado para consultar"]]
+      },
+      {
+        "label": "Resultado",
+        "title": "Preparar la respuesta",
+        "description": "La consulta devuelve el importe y el vencimiento de ejemplo. El agente puede redactar una respuesta para revisión.",
+        "status": "Datos encontrados",
+        "action": "Generar respuesta",
+        "fields": [["Cuota de prueba", "S/ 85,00"], ["Vencimiento simulado", "18 de junio"], ["Entrega", "Vista previa local"]]
+      },
+      {
+        "title": "Respuesta generada",
+        "description": "El resultado queda como borrador dentro de la demostración.",
+        "status": "Simulación completada",
+        "fields": [["Intención resuelta", "Consulta de cuota"], ["Resultado", "Borrador generado"], ["Mensaje real", "Sin envío"]],
+        "message": "Tu cuota de ejemplo es de S/ 85,00 y vence el 18 de junio."
+      }
+    ]
+  },
+  {
+    "id": "itam",
+    "tab": "Activos TI",
+    "title": "Del inventario al retorno",
+    "industry": "corporativos-y-leasing-ti",
+    "industry_text": "Ver ficha de activos y leasing TI",
+    "reference": "EQ-DEMO-042",
+    "stages": [
+      {
+        "label": "Identificación",
+        "title": "Identificar el equipo",
+        "description": "La etiqueta del equipo vincula el portátil al inventario y al custodio de prueba.",
+        "status": "En uso",
+        "action": "Identificar equipo",
+        "fields": [["Tipo", "Portátil de prueba"], ["Serie", "SERIE-DEMO-042"], ["Sede", "Sede ficticia A"]]
+      },
+      {
+        "label": "Actualización",
+        "title": "Actualizar el estado",
+        "description": "Con el equipo identificado, se confirma su preparación y se registra el nuevo estado de custodia.",
+        "status": "Identificado",
+        "action": "Marcar preparado",
+        "fields": [["Custodio", "Operador de prueba"], ["Registro de preparación", "REV-DEMO-018"], ["Estado previsto", "Preparado para retorno"]]
+      },
+      {
+        "label": "Devolución",
+        "title": "Validar el retorno",
+        "description": "Se coteja el identificador con el acta simulada antes de cerrar la cadena de custodia.",
+        "status": "Preparado para retorno",
+        "action": "Registrar devolución",
+        "fields": [["Acta simulada", "ACTA-DEMO-007"], ["Recepción", "Operador de prueba"], ["Registro de auditoría", "Pendiente de cierre"]]
+      },
+      {
+        "title": "Devolución auditada",
+        "description": "El acta ficticia y el cierre de custodia quedan asociados al equipo de prueba.",
+        "status": "Devuelto",
+        "fields": [["Acta simulada", "ACTA-DEMO-007"], ["Evento de auditoría", "AUD-DEMO-002"], ["Custodia", "Cerrada en la simulación"]]
+      }
+    ]
+  }
+]

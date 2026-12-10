@@ -1,5 +1,5 @@
 // Formulario de contacto: validación en el cliente.
-// shortcut: no envía a ningún servidor; conectar a un backend/Formspree/EmailJS cuando exista.
+// shortcut: abre WhatsApp con el mensaje escrito; usar un backend si se quiere guardar las consultas.
 export function initForm(form) {
   if (!form) return;
   const status = form.querySelector('.form__status');
@@ -18,7 +18,10 @@ export function initForm(form) {
       status.textContent = 'Por favor completa todos los campos correctamente.';
       return;
     }
-    status.textContent = '¡Gracias! Te contactaremos pronto.';
+    const { name, service, message } = Object.fromEntries(new FormData(form));
+    const text = `Hola, KIPUGIA. Soy ${name.trim()}. Me interesa ${service}. ${message.trim()}`;
+    window.open(`https://wa.me/${form.dataset.phone}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    status.textContent = 'Se abrió WhatsApp con tu mensaje: falta que lo envíes.';
     form.reset();
   });
 

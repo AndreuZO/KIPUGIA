@@ -1,0 +1,59 @@
+    <section class="industry-intro" aria-labelledby="industry-title">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../../index.html">Inicio</a></li><li><a href="../index.html">Industrias</a></li><li aria-current="page">$label</li></ol></nav>
+        <div class="industry-intro__grid">
+          <header class="industry-intro__copy">
+            <h1 id="industry-title">$industry_title</h1>
+            <p>$summary</p>
+            <div class="industry-intro__actions">
+              <a class="button button--primary" href="#contacto">Agendar diagnóstico</a>
+              <a class="text-link" href="#solucion">Ver solución <span class="arrow" aria-hidden="true"></span></a>
+            </div>
+          </header>
+          <figure class="industry-scene">
+            <img src="../../assets/img/industrias/$slug.webp"
+                 srcset="../../assets/img/industrias/$slug-480.webp 480w, ../../assets/img/industrias/$slug.webp 960w"
+                 sizes="(max-width: 720px) 90vw, 43vw" width="960" height="600" fetchpriority="high" alt="$visual_alt">
+            <figcaption>$visual_title</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section industry-problem" aria-labelledby="problem-title">
+      <div class="wrap section-split">
+        <h2 id="problem-title">El cuello de botella</h2>
+        <p>$problem</p>
+      </div>
+    </section>
+
+    <section class="section industry-solution" id="solucion" aria-labelledby="solutions-title">
+      <div class="wrap industry-solution__grid">
+        <div>
+          <h2 id="solutions-title">Solución digital</h2>
+          <p class="industry-solution__lead">Propuesta del catálogo para esta industria.</p>
+          <ul class="industry-solution__features" role="list">$solutions</ul>
+        </div>
+        <aside class="industry-connections" aria-labelledby="connections-title">
+          <h3 id="connections-title">Integraciones y equipos</h3>
+          <ul class="industry-connections__links" role="list">$integration_tags</ul>
+          <h3>Líneas relacionadas</h3>
+          <ul class="industry-connections__links" role="list">$related_links</ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section industry-outlook" aria-labelledby="targets-title">
+      <div class="wrap">
+        <div class="industry-outlook__panel dark">
+          <header class="section-head">
+            <h2 id="targets-title">Metas de diseño a 90 días</h2>
+            <p>Indicadores de referencia que se ajustan durante el diagnóstico con los datos de tu empresa.</p>
+          </header>
+          <p class="industry-outlook__note" id="target-note">$target_note</p>
+          <dl class="industry-targets" aria-describedby="target-note">$targets</dl>
+        </div>
+      </div>
+    </section>
+
+$contact

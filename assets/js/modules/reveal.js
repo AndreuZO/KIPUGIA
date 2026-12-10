@@ -9,7 +9,7 @@ export function initReveal() {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(({ isIntersecting, target }) => {
       if (!isIntersecting) return;
-      target.classList.add('is-visible');
+      target.classList.add(target.hasAttribute('data-split') ? 'is-split' : 'is-visible');
       // Quita el retraso tras entrar, para que el hover/tilt responda al instante
       target.addEventListener('transitionend', () => target.style.setProperty('--delay', '0ms'), { once: true });
       if (target.dataset.count) countUp(target);
@@ -18,7 +18,7 @@ export function initReveal() {
     });
   }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
 
-  document.querySelectorAll('[data-reveal]').forEach((el) => observer.observe(el));
+  document.querySelectorAll('[data-reveal], [data-split]').forEach((el) => observer.observe(el));
   // Contadores que no están dentro de un [data-reveal]
   document.querySelectorAll('[data-count]').forEach((el) => {
     if (!el.closest('[data-reveal]')) observer.observe(el);
@@ -47,7 +47,6 @@ function splitWords(el) {
     });
   };
   wrap(el);
-  requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('is-split')));
 }
 
 function countUp(el) {

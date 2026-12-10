@@ -1,0 +1,87 @@
+:root {
+  --motion-press: 120ms;
+  --motion-feedback: 220ms;
+  --motion-reveal: 360ms;
+  --motion-activate: 270ms;
+  --motion-scan: 470ms;
+  --motion-trace: 400ms;
+  --motion-signal: 420ms;
+  --motion-stagger: 65ms;
+  --motion-step: 270ms;
+  --motion-travel: 6px;
+  --motion-enter: cubic-bezier(.23, 1, .32, 1);
+  --motion-flow: cubic-bezier(.77, 0, .175, 1);
+}
+
+@media (max-width: 700px) {
+  :root {
+    --motion-travel: 3px;
+    --motion-reveal: 300ms;
+    --motion-scan: 400ms;
+    --motion-trace: 330ms;
+    --motion-signal: 360ms;
+    --motion-stagger: 45ms;
+    --motion-step: 235ms;
+  }
+}
+
+/* Temporary overlays stay invisible outside their active keyframes. */
+.motion-signal, .motion-route, .motion-route-spine { pointer-events: none; opacity: 0; }
+
+.motion-route {
+  position: absolute;
+  z-index: 1;
+  top: calc(50% - 1px);
+  width: calc(var(--route-gap) + 1px);
+  height: 2px;
+  background-color: var(--diagram-complete);
+}
+
+.integration-node[data-side="left"] .motion-route { left: 100%; transform-origin: right; }
+.integration-node[data-side="right"] .motion-route { right: 100%; transform-origin: left; }
+@media (max-width: 760px) {
+  .motion-route { width: calc(var(--route-gap) / 2 + 1px); }
+
+  .motion-route-spine {
+    position: absolute;
+    z-index: 1;
+    left: 50%;
+    width: 2px;
+    transform-origin: top;
+    background-color: var(--diagram-complete);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-enabled :is(.button, .nav-cta, .primary-nav a, .mobile-nav a, .mobile-nav summary,
+    .text-link, .industry-entry, .integration-node, .workbench__tabs button, .demo-utility) {
+    transition:
+      color var(--motion-press) ease,
+      background-color var(--motion-press) ease,
+      border-color var(--motion-press) ease;
+  }
+
+  .motion-enabled :is(.button, .nav-cta, .industry-entry, .text-link) :is(.arrow, .nav-arrow) {
+    transition: transform var(--motion-feedback) var(--motion-enter);
+  }
+
+  .motion-enabled :is(.button, .nav-cta, .industry-entry, .text-link):active :is(.arrow, .nav-arrow) {
+    transform: translateX(2px) rotate(45deg);
+  }
+
+  .motion-enabled :is(.workbench__tabs button, .demo-utility):active:not(:disabled) {
+    background-color: var(--surface-soft);
+    color: var(--text-primary);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .motion-enabled :is(.button, .nav-cta, .industry-entry, .text-link):hover :is(.arrow, .nav-arrow) {
+      transform: translateX(3px) rotate(45deg);
+    }
+  }
+}
+
+:is(.primary-nav, .mobile-nav) a:focus-visible, .text-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}

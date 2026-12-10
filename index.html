@@ -4,9 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>KIPUGIA | Tecnología que conecta y transforma</title>
-  <meta name="description" content="KIPUGIA: software logístico, automatización empresarial y consultoría de procesos para empresas en el Perú.">
+  <meta name="description" content="KIPUGIA: software logístico, automatización e inteligencia artificial, consultoría de procesos y soporte TI para empresas en el Perú.">
   <meta name="theme-color" content="#071B49">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="KIPUGIA | Tecnología que conecta y transforma">
+  <meta property="og:description" content="KIPUGIA: software logístico, automatización e inteligencia artificial, consultoría de procesos y soporte TI para empresas en el Perú.">
+  <link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,17 +25,15 @@
   <!-- ========== HEADER ========== -->
   <header class="header" id="header">
     <div class="container header__inner">
-      <a href="#inicio" class="logo" aria-label="KIPUGIA inicio">
-        <svg class="logo__mark" viewBox="0 0 64 72" aria-hidden="true"><use href="#kipugia-mark"/></svg>
-        <span class="logo__text">KIPUGI<span>A</span></span>
-      </a>
+      <a href="#inicio" class="logo" aria-label="KIPUGIA inicio"><img class="logo__image" src="assets/img/logo-kipugia-blanco.png" width="168" height="56" alt=""></a>
 
       <nav class="nav" id="nav" aria-label="Principal">
         <ul class="nav__list">
-          <li><a href="#inicio" class="nav__link">Inicio</a></li>
-          <li><a href="#servicios" class="nav__link">Servicios</a></li>
-          <li><a href="#proceso" class="nav__link">Proceso</a></li>
-          <li><a href="#proyectos" class="nav__link">Proyectos</a></li>
+          <li><a href="#lineas" class="nav__link">Líneas</a></li>
+          <li><a href="#industrias" class="nav__link">Industrias</a></li>
+          <li><a href="#integraciones" class="nav__link">Integraciones</a></li>
+          <li><a href="#demostraciones" class="nav__link">Demos</a></li>
+          <li><a href="#metodologia" class="nav__link">Método</a></li>
           <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
           <li><a href="#contacto" class="btn btn--primary btn--sm" data-magnetic>Contáctanos</a></li>
         </ul>
@@ -44,252 +46,628 @@
   </header>
 
   <main id="main">
-    <!-- ========== HERO ========== -->
+    <!-- ========== PORTADA ========== -->
     <section class="hero" id="inicio">
       <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
       <div class="hero__glow" aria-hidden="true"></div>
 
       <div class="container hero__content">
-        <p class="eyebrow" data-reveal>Soluciones tecnológicas para empresas</p>
+        <div class="hero__text">
+        <p class="eyebrow" data-reveal>Tecnología para toda tu operación</p>
         <h1 class="hero__title" data-split>Tecnología que <span class="gradient-text">conecta</span> y <span class="gradient-text">transforma</span></h1>
         <p class="hero__subtitle" data-reveal data-delay="400">
-          Desarrollamos software logístico, automatizamos procesos y te acompañamos con consultoría
-          para que tu empresa opere más rápido, con menos errores y con datos en tiempo real.
+          Software, automatización e inteligencia artificial, consultoría y soporte TI para empresas en Perú.
         </p>
         <div class="hero__actions" data-reveal data-delay="550">
-          <a href="#servicios" class="btn btn--primary" data-magnetic>Ver servicios</a>
-          <a href="#proyectos" class="btn btn--ghost" data-magnetic>Nuestros proyectos</a>
+          <a href="#contacto" class="btn btn--primary" data-magnetic>Agendar diagnóstico</a>
+          <a href="#industrias" class="btn btn--ghost" data-magnetic>Ver industrias</a>
         </div>
 
         <ul class="hero__stats" data-reveal data-delay="700">
-          <li><strong data-count="12">0</strong><span>Servicios tecnológicos</span></li>
-          <li><strong data-count="24">0</strong><span>h · Tiempo de respuesta</span></li>
-          <li><strong data-count="100">0</strong><span>% Soluciones a medida</span></li>
+          <li><strong data-count="4">0</strong><span>Líneas de negocio</span></li>
+          <li><strong data-count="10">0</strong><span>Industrias con solución propuesta</span></li>
+          <li><strong data-count="20">0</strong><span>min · Diagnóstico inicial</span></li>
         </ul>
+        </div>
+
+        <div class="hero__panel" data-reveal="zoom" data-delay="500">
+          <figure class="flowcard" id="heroFlow" data-tilt aria-label="Simulación: un pedido pasa por WhatsApp, almacén, guía y reporte">
+            <figcaption class="flowcard__bar">
+              <b>Un pedido, de principio a fin</b>
+              <span>Datos ficticios</span>
+              <button type="button" aria-label="Pausar la animación"><i data-lucide="pause"></i><i data-lucide="play"></i></button>
+            </figcaption>
+            <ol class="flowcard__track"><li><i data-lucide="message-circle"></i><span>Pedido</span></li><li><i data-lucide="warehouse"></i><span>Almacén</span></li><li><i data-lucide="file-check-2"></i><span>Guía</span></li><li><i data-lucide="line-chart"></i><span>Reporte</span></li></ol>
+            <div class="flowcard__stage"><div class="flowcard__scene"><h3>Pedido recibido por WhatsApp</h3><p class="flowcard__msg">Hola, necesito 12 unidades del kit de embalaje.<time>10:24</time></p><p class="flowcard__msg flowcard__msg--out">Pedido PED-DEMO-016 registrado.<time>10:24</time></p></div><div class="flowcard__scene"><h3>Recoger en la ubicación A-03</h3><div class="flowcard__racks"><span>A-01</span><span>A-02</span><span class=is-target>A-03</span><span>A-04</span><span>A-05</span><span>A-06</span><span>A-07</span><span>A-08</span></div></div><div class="flowcard__scene"><h3>Guía de remisión simulada</h3><div class="flowcard__doc"><span><i data-lucide="check"></i></span><div><b>GUIA-DEMO-006</b><small>12 de 12 unidades verificadas</small></div></div></div><div class="flowcard__scene"><h3>Despacho registrado en el tablero</h3><div class="flowcard__bars" aria-hidden="true"><i style="--h:45%"></i><i style="--h:62%"></i><i style="--h:38%"></i><i style="--h:74%"></i><i style="--h:55%"></i><i style="--h:88%"></i><i style="--h:100%"></i></div></div></div>
+          </figure>
+        </div>
       </div>
 
-      <a href="#servicios" class="hero__scroll" aria-label="Bajar a servicios"><span></span></a>
+      <a href="#lineas" class="hero__scroll" aria-label="Bajar a líneas de negocio"><span></span></a>
     </section>
 
-    <!-- ========== MARQUEE ========== -->
-    <div class="marquee" aria-label="Tecnologías">
-      <div class="marquee__track">
-        <span>Node.js</span><span>Python</span><span>React</span><span>Flutter</span><span>Power BI</span><span>AWS</span><span>Azure</span><span>PostgreSQL</span><span>n8n</span><span>WhatsApp API</span><span>SUNAT</span><span>Docker</span>
-        <span aria-hidden="true">Node.js</span><span aria-hidden="true">Python</span><span aria-hidden="true">React</span><span aria-hidden="true">Flutter</span><span aria-hidden="true">Power BI</span><span aria-hidden="true">AWS</span><span aria-hidden="true">Azure</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">n8n</span><span aria-hidden="true">WhatsApp API</span><span aria-hidden="true">SUNAT</span><span aria-hidden="true">Docker</span>
-      </div>
+    <!-- ========== CINTA DE RUBROS ========== -->
+    <div class="marquee" aria-label="Rubros">
+      <div class="marquee__track"><span>Distribución mayorista</span><span>Gastronomía</span><span>Deporte y membresías</span><span>Entretenimiento</span><span>Belleza y bienestar</span><span>Servicios profesionales</span><span>Salud</span><span>Educación</span><span>Automotriz y flotas</span><span>Activos y leasing TI</span><span aria-hidden="true">Distribución mayorista</span><span aria-hidden="true">Gastronomía</span><span aria-hidden="true">Deporte y membresías</span><span aria-hidden="true">Entretenimiento</span><span aria-hidden="true">Belleza y bienestar</span><span aria-hidden="true">Servicios profesionales</span><span aria-hidden="true">Salud</span><span aria-hidden="true">Educación</span><span aria-hidden="true">Automotriz y flotas</span><span aria-hidden="true">Activos y leasing TI</span></div>
     </div>
 
-    <!-- ========== SERVICIOS ========== -->
-    <section class="section services" id="servicios">
+    <!-- ========== LÍNEAS DE NEGOCIO ========== -->
+    <section class="section lines" id="lineas">
       <div class="container">
-        <header class="section__head" data-reveal>
-          <p class="eyebrow">Servicios</p>
-          <h2 class="section__title">Lo que hacemos <span class="gradient-text">mejor</span></h2>
-          <p class="section__subtitle">Soluciones a medida enfocadas en eficiencia operativa, control y crecimiento.</p>
+        <header class="section__head">
+          <p class="eyebrow" data-reveal>Líneas de negocio</p>
+          <h2 class="section__title" data-split>Cuatro capacidades, <span class="gradient-text">una sola operación</span></h2>
+          <p class="section__subtitle" data-reveal data-delay="200">Para identificar el problema, implementar la solución y respaldar la operación.</p>
         </header>
-
-        <!-- Prioridad ALTA: servicios principales -->
-        <div class="services__featured">
-          <article class="card card--featured" data-reveal data-tilt>
-            <span class="card__num">01</span>
-            <div class="card__icon"><i data-lucide="truck"></i></div>
-            <h3 class="card__title">Software logístico</h3>
-            <p class="card__subtitle">Control total de inventarios, almacenes, rutas y despachos en una sola plataforma.</p>
-            <p class="card__text">Inventario en tiempo real, picking con código de barras, rutas optimizadas y trazabilidad de cada pedido desde el almacén hasta tu cliente.</p>
-            <a href="#contacto" class="card__link">Solicitar demo <i data-lucide="arrow-right"></i></a>
+        <div class="lines__list">
+          <article class="line" id="software-logistico">
+            <div class="line__copy" data-reveal="left">
+              <span class="line__num">01</span>
+              <div class="line__icon"><i data-lucide="truck"></i></div>
+              <h3>Software logístico</h3>
+              <p>Inventario, ubicaciones, picking y despacho con trazabilidad por códigos de barras o QR.</p>
+              <p class="line__output"><i data-lucide="check-circle-2"></i><span>WMS, app de almacén y guías electrónicas SUNAT.</span></p>
+              <a class="line__link" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Me+interesa+revisar+Software+log%C3%ADstico." target="_blank" rel="noopener">Consultar por esta línea <i data-lucide="arrow-right"></i></a>
+            </div>
+            <div class="line__media" data-reveal="right">
+              <figure class="line__art" data-tilt>
+                <img src="assets/img/fotos/software-logistico.jpg" width="1100" height="820" loading="lazy" alt="Operario usando una tablet dentro de un almacén">
+                <figcaption><i data-lucide="scan-line"></i>Trazabilidad por código de barras o QR</figcaption>
+              </figure>
+            </div>
+          </article><article class="line line--flip" id="automatizacion-ia">
+            <div class="line__copy" data-reveal="right">
+              <span class="line__num">02</span>
+              <div class="line__icon"><i data-lucide="bot"></i></div>
+              <h3>Automatización e inteligencia artificial</h3>
+              <p>Agentes de IA en WhatsApp, automatización entre sistemas y reportes automáticos.</p>
+              <p class="line__output"><i data-lucide="check-circle-2"></i><span>Bots de ventas, cobranza y soporte conectados a tu POS, ERP o planillas.</span></p>
+              <a class="line__link" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Me+interesa+revisar+Automatizaci%C3%B3n+e+IA." target="_blank" rel="noopener">Consultar por esta línea <i data-lucide="arrow-right"></i></a>
+            </div>
+            <div class="line__media" data-reveal="left">
+              <figure class="line__art" data-tilt>
+                <img src="assets/img/fotos/automatizacion-ia.jpg" width="1100" height="820" loading="lazy" alt="Persona escribiendo un mensaje en su teléfono">
+                <figcaption><i data-lucide="message-circle"></i>Agentes de IA en WhatsApp</figcaption>
+              </figure>
+            </div>
+          </article><article class="line" id="consultoria">
+            <div class="line__copy" data-reveal="left">
+              <span class="line__num">03</span>
+              <div class="line__icon"><i data-lucide="target"></i></div>
+              <h3>Consultoría de procesos</h3>
+              <p>Medimos el cuello de botella y priorizamos los cambios que se pueden medir en la operación.</p>
+              <p class="line__output"><i data-lucide="check-circle-2"></i><span>Diagnóstico, procedimientos y tablero de indicadores.</span></p>
+              <a class="line__link" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Me+interesa+revisar+Consultor%C3%ADa+de+procesos." target="_blank" rel="noopener">Consultar por esta línea <i data-lucide="arrow-right"></i></a>
+            </div>
+            <div class="line__media" data-reveal="right">
+              <figure class="line__art" data-tilt>
+                <img src="assets/img/fotos/consultoria.jpg" width="1100" height="820" loading="lazy" alt="Dos profesionales analizando un proceso en una pizarra">
+                <figcaption><i data-lucide="line-chart"></i>Cambios que se pueden medir</figcaption>
+              </figure>
+            </div>
+          </article><article class="line line--flip" id="soporte-ti">
+            <div class="line__copy" data-reveal="right">
+              <span class="line__num">04</span>
+              <div class="line__icon"><i data-lucide="headset"></i></div>
+              <h3>Soporte tecnológico y gestión de activos TI</h3>
+              <p>Mesa de ayuda, redes, hardware logístico y cierre ordenado de equipos en leasing.</p>
+              <p class="line__output"><i data-lucide="check-circle-2"></i><span>Inventario de activos, lectores, impresoras y borrado certificado cuando corresponda.</span></p>
+              <a class="line__link" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Me+interesa+revisar+Soporte+y+activos+TI." target="_blank" rel="noopener">Consultar por esta línea <i data-lucide="arrow-right"></i></a>
+            </div>
+            <div class="line__media" data-reveal="left">
+              <figure class="line__art" data-tilt>
+                <img src="assets/img/fotos/soporte-ti.jpg" width="1100" height="820" loading="lazy" alt="Técnico trabajando en un gabinete de servidores">
+                <figcaption><i data-lucide="shield-check"></i>Mesa de ayuda y activos TI</figcaption>
+              </figure>
+            </div>
           </article>
-
-          <article class="card card--featured" data-reveal data-delay="120" data-tilt>
-            <span class="card__num">02</span>
-            <div class="card__icon"><i data-lucide="workflow"></i></div>
-            <h3 class="card__title">Automatización empresarial</h3>
-            <p class="card__subtitle">Elimina tareas repetitivas y conecta tus sistemas para que trabajen solos.</p>
-            <p class="card__text">Conectamos tu ERP, correo, hojas de cálculo y WhatsApp para que reportes, cobranzas y aprobaciones se ejecuten sin intervención manual.</p>
-            <a href="#contacto" class="card__link">Automatizar mi empresa <i data-lucide="arrow-right"></i></a>
-          </article>
-
-          <article class="card card--featured" data-reveal data-delay="240" data-tilt>
-            <span class="card__num">03</span>
-            <div class="card__icon"><i data-lucide="target"></i></div>
-            <h3 class="card__title">Consultoría de procesos</h3>
-            <p class="card__subtitle">Analizamos, rediseñamos y optimizamos tus procesos antes de digitalizarlos.</p>
-            <p class="card__text">Mapeamos tus procesos, detectamos cuellos de botella y definimos una hoja de ruta tecnológica con prioridades claras y retorno medible.</p>
-            <a href="#contacto" class="card__link">Agendar consultoría <i data-lucide="arrow-right"></i></a>
-          </article>
-        </div>
-
-        <!-- Prioridad MEDIA -->
-        <div class="services__grid">
-          <article class="card" data-reveal data-tilt>
-            <div class="card__icon"><i data-lucide="smartphone"></i></div>
-            <h3 class="card__title">Aplicaciones móviles</h3>
-            <p class="card__subtitle">Apps Android e iOS conectadas a tu operación.</p>
-          </article>
-          <article class="card" data-reveal data-delay="100" data-tilt>
-            <div class="card__icon"><i data-lucide="bot"></i></div>
-            <h3 class="card__title">Agentes de IA por WhatsApp</h3>
-            <p class="card__subtitle">Atención, ventas y soporte 24/7 con inteligencia artificial.</p>
-          </article>
-          <article class="card" data-reveal data-delay="200" data-tilt>
-            <div class="card__icon"><i data-lucide="bar-chart-3"></i></div>
-            <h3 class="card__title">Business Intelligence</h3>
-            <p class="card__subtitle">Dashboards y reportes para decidir con datos.</p>
-          </article>
-          <article class="card" data-reveal data-delay="300" data-tilt>
-            <div class="card__icon"><i data-lucide="file-check-2"></i></div>
-            <h3 class="card__title">Integraciones SUNAT</h3>
-            <p class="card__subtitle">Facturación electrónica y guías integradas a tu sistema.</p>
-          </article>
-        </div>
-
-        <!-- Prioridad BAJA: servicios complementarios -->
-        <div class="services__extra" data-reveal>
-          <p class="services__extra-title">También ofrecemos</p>
-          <ul class="chips">
-            <li class="chip"><i data-lucide="cloud"></i> Migraciones a la nube</li>
-            <li class="chip"><i data-lucide="recycle"></i> Operaciones ITAD</li>
-            <li class="chip"><i data-lucide="network"></i> Cableado estructurado</li>
-            <li class="chip"><i data-lucide="headset"></i> Help Desk externo</li>
-            <li class="chip"><i data-lucide="wrench"></i> Mantenimiento de hardware</li>
-          </ul>
         </div>
       </div>
     </section>
 
-    <!-- ========== PROCESO ========== -->
-    <section class="section section--dark process" id="proceso">
+    <!-- ========== INDUSTRIAS ========== -->
+    <section class="section industries" id="industrias">
       <div class="container">
-        <header class="section__head" data-reveal>
-          <p class="eyebrow">Cómo trabajamos</p>
-          <h2 class="section__title">De la idea a la <span class="gradient-text">transformación</span></h2>
-          <p class="section__subtitle">Un método claro, medible y con entregas continuas.</p>
+        <header class="section__head">
+          <p class="eyebrow" data-reveal>Soluciones por industria</p>
+          <h2 class="section__title" data-split>Elige tu <span class="gradient-text">rubro</span></h2>
+          <p class="section__subtitle" data-reveal data-delay="200">Revisa los cuellos de botella, las soluciones y los indicadores que se pueden medir en tu negocio.</p>
         </header>
+        <div class="industries__tabs" role="tablist" aria-label="Elegir industria">
+          <button type="button" role="tab" id="tab-importadoras-y-distribuidoras" aria-controls="ind-importadoras-y-distribuidoras" data-reveal="zoom" data-delay="0"><i data-lucide="warehouse"></i><span>Distribución mayorista</span></button><button type="button" role="tab" id="tab-restaurantes-y-dark-kitchens" aria-controls="ind-restaurantes-y-dark-kitchens" data-reveal="zoom" data-delay="70"><i data-lucide="utensils"></i><span>Gastronomía</span></button><button type="button" role="tab" id="tab-gimnasios-y-centros-deportivos" aria-controls="ind-gimnasios-y-centros-deportivos" data-reveal="zoom" data-delay="140"><i data-lucide="dumbbell"></i><span>Deporte y membresías</span></button><button type="button" role="tab" id="tab-bares-y-entretenimiento" aria-controls="ind-bares-y-entretenimiento" data-reveal="zoom" data-delay="210"><i data-lucide="martini"></i><span>Entretenimiento</span></button><button type="button" role="tab" id="tab-peluquerias-y-centros-esteticos" aria-controls="ind-peluquerias-y-centros-esteticos" data-reveal="zoom" data-delay="280"><i data-lucide="scissors"></i><span>Belleza y bienestar</span></button><button type="button" role="tab" id="tab-notarias-y-estudios" aria-controls="ind-notarias-y-estudios" data-reveal="zoom" data-delay="0"><i data-lucide="scale"></i><span>Servicios profesionales</span></button><button type="button" role="tab" id="tab-clinicas-y-veterinarias" aria-controls="ind-clinicas-y-veterinarias" data-reveal="zoom" data-delay="70"><i data-lucide="stethoscope"></i><span>Salud</span></button><button type="button" role="tab" id="tab-colegios-e-institutos" aria-controls="ind-colegios-e-institutos" data-reveal="zoom" data-delay="140"><i data-lucide="graduation-cap"></i><span>Educación</span></button><button type="button" role="tab" id="tab-talleres-y-flotas" aria-controls="ind-talleres-y-flotas" data-reveal="zoom" data-delay="210"><i data-lucide="car"></i><span>Automotriz y flotas</span></button><button type="button" role="tab" id="tab-corporativos-y-leasing-ti" aria-controls="ind-corporativos-y-leasing-ti" data-reveal="zoom" data-delay="280"><i data-lucide="laptop"></i><span>Activos y leasing TI</span></button>
+        </div>
+        <div class="industries__panels">
+          <article class="industry" id="ind-importadoras-y-distribuidoras" role="tabpanel" aria-labelledby="tab-importadoras-y-distribuidoras">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/importadoras-y-distribuidoras.jpg" width="1100" height="720" loading="lazy" alt="Pasillo de un almacén con estanterías altas llenas de mercadería">
+                <figcaption>Lectura de inventario en almacén</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Importadoras y Distribuidoras Mayoristas</h3>
+                <p class="industry__summary">Inventario, picking y guías electrónicas desde la recepción hasta la entrega.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>El kardex vive en Excel, el stock del sistema no coincide con el pasillo y el picking se hace de memoria. Las guías SUNAT se rehacen a mano al final del día, los lotes vencen en anaquel y cada diferencia de inventario se descubre cuando el cliente ya reclamó.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>WMS con ubicaciones, lotes y alertas de stock mínimo, más app de recepción, conteo y picking por código de barras o QR.</li><li>Emisión de guías de remisión electrónicas conectada a SUNAT y confirmación de entrega con foto y firma desde el celular.</li><li>Copiloto de IA por WhatsApp para consultar stock y pedidos, e impresora térmica y lector inalámbrico en almacén.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>−45%</dt><dd>tiempo de armado y despacho de pedidos</dd></div><div><dt data-target>−30%</dt><dd>mermas por vencimiento o stock fantasma</dd></div><div><dt data-target>&lt; 2 min</dt><dd>para emitir cada guía electrónica</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="sunat">SUNAT</a></li><li><a class="chip" href="#integraciones" data-node="whatsapp">WhatsApp</a></li><li><a class="chip" href="#integraciones" data-node="equipos">Equipos de operación</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#software-logistico"><i data-lucide="truck"></i> Software logístico</a></li><li><a class="chip" href="#automatizacion-ia"><i data-lucide="bot"></i> Automatización e IA</a></li><li><a class="chip" href="#soporte-ti"><i data-lucide="headset"></i> Soporte y activos TI</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Importadoras+y+Distribuidoras+Mayoristas." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article><article class="industry" id="ind-restaurantes-y-dark-kitchens" role="tabpanel" aria-labelledby="tab-restaurantes-y-dark-kitchens">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/restaurantes-y-dark-kitchens.jpg" width="1100" height="720" loading="lazy" alt="Cocinero trabajando en la cocina de un restaurante">
+                <figcaption>Comandas de caja a cocina</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Restaurantes, Pollerías y Dark Kitchens</h3>
+                <p class="industry__summary">Comandas, recetas, caja y delivery conectados en la misma operación.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>La comanda se pierde entre cocina y salón, las recetas no descuentan insumos y la merma del pollo, el aceite o el gaseo se ve recién en el cierre. Delivery, caja y SUNAT no conversan: el cuadre ocupa la madrugada y el mozo no sabe qué plato conviene empujar.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>POS con recetas y descuento automático de insumos, comandas a cocina y cierre de caja en un solo corte.</li><li>Bot de WhatsApp con IA que toma pedidos, sugiere combos y confirma delivery sin pasar por el teléfono del dueño.</li><li>Facturación electrónica SUNAT y tablero diario de food cost, plato más rentable y merma por insumo.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>−28%</dt><dd>merma de insumos sobre venta</dd></div><div><dt data-target>+15%</dt><dd>ticket promedio por combo sugerido</dd></div><div><dt data-target>−70%</dt><dd>tiempo de cierre y cuadre de caja</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="pos">POS</a></li><li><a class="chip" href="#integraciones" data-node="whatsapp">WhatsApp</a></li><li><a class="chip" href="#integraciones" data-node="sunat">SUNAT</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#automatizacion-ia"><i data-lucide="bot"></i> Automatización e IA</a></li><li><a class="chip" href="#software-logistico"><i data-lucide="truck"></i> Software logístico</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Restaurantes%2C+Poller%C3%ADas+y+Dark+Kitchens." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article><article class="industry" id="ind-gimnasios-y-centros-deportivos" role="tabpanel" aria-labelledby="tab-gimnasios-y-centros-deportivos">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/gimnasios-y-centros-deportivos.jpg" width="1100" height="720" loading="lazy" alt="Sala de entrenamiento de un gimnasio con máquinas">
+                <figcaption>Ingreso con código QR</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Gimnasios, Centros Deportivos y Academias</h3>
+                <p class="industry__summary">Membresías, acceso por QR y cobros vinculados a la asistencia.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>La recepción persigue mensualidades vencidas por WhatsApp personal, el aforo se anota en un cuaderno y las clases grupales se llenan de inasistencias. Nadie ve, en un solo número, cuántos socios se van este mes ni quién está por congelar.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>Membresías, control de acceso por QR y agenda de clases con cupo real, conectadas a la caja.</li><li>Cobranza automática por WhatsApp: aviso antes del vencimiento, enlace de pago y corte de morosos cada mañana.</li><li>Tablero de retención, asistencia y ingresos recurrentes para la gerencia del local.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>−50%</dt><dd>morosidad de mensualidades</dd></div><div><dt data-target>−35%</dt><dd>tiempo de la recepción en caja y acceso</dd></div><div><dt data-target>+20%</dt><dd>renovaciones frente a la operación manual</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="pos">POS</a></li><li><a class="chip" href="#integraciones" data-node="whatsapp">WhatsApp</a></li><li><a class="chip" href="#integraciones" data-node="equipos">Equipos de operación</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#automatizacion-ia"><i data-lucide="bot"></i> Automatización e IA</a></li><li><a class="chip" href="#consultoria"><i data-lucide="target"></i> Consultoría de procesos</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Gimnasios%2C+Centros+Deportivos+y+Academias." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article><article class="industry" id="ind-bares-y-entretenimiento" role="tabpanel" aria-labelledby="tab-bares-y-entretenimiento">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/bares-y-entretenimiento.jpg" width="1100" height="720" loading="lazy" alt="Bartender preparando un trago en la barra de un bar">
+                <figcaption>Inventario de barra y control de aforo</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Discotecas, Bares y Centros de Entretenimiento</h3>
+                <p class="industry__summary">Control de barra, reservas y aforo con un corte por turno.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>La barra no sabe cuántas botellas salieron, las mesas VIP se reservan por chat suelto y el corte de caja no cuadra con el inventario. En puerta se forma cola mientras adentro hay mesas vacías en la hora valle.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>POS de barra con recetas de tragos, descuento de botellas y corte de turno por bartender.</li><li>Reservas y lista de puerta por WhatsApp con IA, QR de acceso y control de aforo en tiempo real.</li><li>Comprobantes electrónicos y reporte de merma, ocupación y ticket por noche, listo antes de cerrar.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>−30%</dt><dd>merma de barra por noche</dd></div><div><dt data-target>+25%</dt><dd>ocupación de mesas en hora valle</dd></div><div><dt data-target>12 min</dt><dd>corte de caja, de horas a minutos</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="pos">POS</a></li><li><a class="chip" href="#integraciones" data-node="whatsapp">WhatsApp</a></li><li><a class="chip" href="#integraciones" data-node="sunat">SUNAT</a></li><li><a class="chip" href="#integraciones" data-node="equipos">Equipos de operación</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#automatizacion-ia"><i data-lucide="bot"></i> Automatización e IA</a></li><li><a class="chip" href="#software-logistico"><i data-lucide="truck"></i> Software logístico</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Discotecas%2C+Bares+y+Centros+de+Entretenimiento." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article><article class="industry" id="ind-peluquerias-y-centros-esteticos" role="tabpanel" aria-labelledby="tab-peluquerias-y-centros-esteticos">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/peluquerias-y-centros-esteticos.jpg" width="1100" height="720" loading="lazy" alt="Barberos atendiendo a un cliente">
+                <figcaption>Agenda con confirmación de citas</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Peluquerías, Barberías y Centros Estéticos</h3>
+                <p class="industry__summary">Agenda, caja y comisiones con recordatorios y lista de espera.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>La agenda vive en el WhatsApp de la recepcionista, el cliente no llega y el hueco no se rellena. Las comisiones se calculan en una hoja al final de la semana y el retail (tintes, serum, cera) se agota sin que nadie lo note.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>Agenda en línea con recordatorio automático y lista de espera que ofrece el hueco al siguiente cliente.</li><li>Ficha del cliente, comisiones por servicio y caja diaria, sin rehacer la planilla del estilista.</li><li>Inventario de retail y bot de WhatsApp que confirma citas, reprogramaciones y recompra de producto.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>−40%</dt><dd>inasistencias a la cita reservada</dd></div><div><dt data-target>+22%</dt><dd>venta de retail por cliente atendido</dd></div><div><dt data-target>Mismo día</dt><dd>comisiones calculadas, sin planilla manual</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="whatsapp">WhatsApp</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#automatizacion-ia"><i data-lucide="bot"></i> Automatización e IA</a></li><li><a class="chip" href="#consultoria"><i data-lucide="target"></i> Consultoría de procesos</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Peluquer%C3%ADas%2C+Barber%C3%ADas+y+Centros+Est%C3%A9ticos." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article><article class="industry" id="ind-notarias-y-estudios" role="tabpanel" aria-labelledby="tab-notarias-y-estudios">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/notarias-y-estudios.jpg" width="1100" height="720" loading="lazy" alt="Profesionales revisando documentos sobre un escritorio">
+                <figcaption>Expediente digital y alertas de plazos</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Notarías, Estudios Jurídicos y Contables</h3>
+                <p class="industry__summary">Expedientes, plazos y honorarios en un flujo común.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>El expediente está en una carpeta, en un correo o en el escritorio de alguien que salió. Los plazos se siguen de memoria, el cliente llama para preguntar «¿en qué va lo mío?» y los honorarios se cobran semanas después de entregar el trabajo.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>Expediente digital con responsable, estado y documentos en un solo repositorio, buscable en segundos.</li><li>Alertas de plazos y bot de WhatsApp que informa el estado al cliente sin interrumpir al abogado o al contador.</li><li>Honorarios, anticipos y facturación electrónica SUNAT ligados al expediente, con recordatorio de saldo.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>−60%</dt><dd>tiempo buscando expedientes y versiones</dd></div><div><dt data-target>−30%</dt><dd>días del ciclo de cobranza de honorarios</dd></div><div><dt data-target>0</dt><dd>plazos vencidos por olvido del calendario</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="whatsapp">WhatsApp</a></li><li><a class="chip" href="#integraciones" data-node="sunat">SUNAT</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#automatizacion-ia"><i data-lucide="bot"></i> Automatización e IA</a></li><li><a class="chip" href="#consultoria"><i data-lucide="target"></i> Consultoría de procesos</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Notar%C3%ADas%2C+Estudios+Jur%C3%ADdicos+y+Contables." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article><article class="industry" id="ind-clinicas-y-veterinarias" role="tabpanel" aria-labelledby="tab-clinicas-y-veterinarias">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/clinicas-y-veterinarias.jpg" width="1100" height="720" loading="lazy" alt="Dentista atendiendo a un paciente">
+                <figcaption>Historia clínica y agenda por profesional</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Clínicas Dentales, Policlínicos y Veterinarias</h3>
+                <p class="industry__summary">Agenda por profesional, presupuestos e inventario de insumos.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>La silla o el consultorio queda vacío por un paciente que no avisó, la historia clínica está en papel y el presupuesto se manda por WhatsApp sin seguimiento. Los insumos clínicos se acaban a mitad de procedimiento y la facturación se deja para el fin de semana.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>Agenda por profesional con recordatorio, confirmación y relleno de huecos, más historia clínica digital.</li><li>Presupuestos con seguimiento por WhatsApp e IA, y cobranza del saldo antes de la siguiente cita.</li><li>Inventario de insumos por procedimiento y comprobantes electrónicos SUNAT emitidos en recepción.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>−35%</dt><dd>huecos de agenda no rellenados</dd></div><div><dt data-target>+20%</dt><dd>presupuestos que se convierten en cita</dd></div><div><dt data-target>−25%</dt><dd>quiebres y merma de insumos clínicos</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="whatsapp">WhatsApp</a></li><li><a class="chip" href="#integraciones" data-node="sunat">SUNAT</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#automatizacion-ia"><i data-lucide="bot"></i> Automatización e IA</a></li><li><a class="chip" href="#consultoria"><i data-lucide="target"></i> Consultoría de procesos</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Cl%C3%ADnicas+Dentales%2C+Policl%C3%ADnicos+y+Veterinarias." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article><article class="industry" id="ind-colegios-e-institutos" role="tabpanel" aria-labelledby="tab-colegios-e-institutos">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/colegios-e-institutos.jpg" width="1100" height="720" loading="lazy" alt="Estudiantes trabajando juntos con una laptop">
+                <figcaption>Matrícula en línea y portal de familias</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Colegios Privados, Institutos y Centros de Capacitación</h3>
+                <p class="industry__summary">Matrículas, pensiones y atención a familias en línea.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>La pensión se cobra persiguiendo a cada familia, las notas viven en Excel y secretaría responde las mismas preguntas todo el día. La matrícula sigue siendo una cola presencial con papeles que ya estaban en el sistema del año pasado.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>Portal de familias: pensiones, boletas, asistencia y comunicados, con cobranza automática por WhatsApp.</li><li>Matrícula en línea y bot que responde vacantes, cronograma y requisitos sin ocupar a secretaría.</li><li>Tablero de morosidad, ocupación de aulas y asistencia para dirección, con comprobantes SUNAT.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>−40%</dt><dd>morosidad de pensiones al día 15</dd></div><div><dt data-target>−65%</dt><dd>consultas repetitivas a secretaría</dd></div><div><dt data-target>100%</dt><dd>matrícula digital, sin cola de papeles</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="whatsapp">WhatsApp</a></li><li><a class="chip" href="#integraciones" data-node="sunat">SUNAT</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#automatizacion-ia"><i data-lucide="bot"></i> Automatización e IA</a></li><li><a class="chip" href="#consultoria"><i data-lucide="target"></i> Consultoría de procesos</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Colegios+Privados%2C+Institutos+y+Centros+de+Capacitaci%C3%B3n." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article><article class="industry" id="ind-talleres-y-flotas" role="tabpanel" aria-labelledby="tab-talleres-y-flotas">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/talleres-y-flotas.jpg" width="1100" height="720" loading="lazy" alt="Auto en revisión dentro de un taller mecánico">
+                <figcaption>Orden digital y control de repuestos</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Talleres Automotrices, Flotas y Servicios Técnicos</h3>
+                <p class="industry__summary">Órdenes de trabajo, repuestos y mantenimiento con seguimiento.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>La orden de trabajo está en una hoja que se mancha de grasa, el repuesto se busca dos veces y el cliente llama para saber si el auto ya sale. La cotización demora horas, la flota no tiene su próximo mantenimiento y la factura no coincide con lo que se cambió.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>Orden de trabajo digital con fotos, repuestos y estado visible para patio, almacén y recepción.</li><li>Cotización y avisos al cliente por WhatsApp con IA, más recordatorio de mantenimiento por kilometraje o fecha.</li><li>Kardex de repuestos, integración al POS y comprobante electrónico SUNAT al entregar la unidad.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>−40%</dt><dd>tiempo desde el ingreso hasta la cotización</dd></div><div><dt data-target>+18%</dt><dd>venta de repuestos por orden cerrada</dd></div><div><dt data-target>90%</dt><dd>órdenes con estado visible para el cliente</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="pos">POS</a></li><li><a class="chip" href="#integraciones" data-node="whatsapp">WhatsApp</a></li><li><a class="chip" href="#integraciones" data-node="sunat">SUNAT</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#software-logistico"><i data-lucide="truck"></i> Software logístico</a></li><li><a class="chip" href="#automatizacion-ia"><i data-lucide="bot"></i> Automatización e IA</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Talleres+Automotrices%2C+Flotas+y+Servicios+T%C3%A9cnicos." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article><article class="industry" id="ind-corporativos-y-leasing-ti" role="tabpanel" aria-labelledby="tab-corporativos-y-leasing-ti">
+            <div class="industry__top">
+              <figure class="industry__media">
+                <img src="assets/img/fotos/corporativos-y-leasing-ti.jpg" width="1100" height="720" loading="lazy" alt="Equipo de oficina trabajando con laptops">
+                <figcaption>Inventario ITAM y retorno de equipos</figcaption>
+              </figure>
+              <div class="industry__intro">
+                <h3>Empresas Corporativas y Arrendadoras de Equipos (Leasing TI)</h3>
+                <p class="industry__summary">Inventario, mesa de ayuda y devoluciones de equipos con trazabilidad.</p>
+                <h4><i data-lucide="alert-triangle"></i> El cuello de botella</h4>
+                <p>Nadie sabe con certeza qué laptop está en qué sede ni quién la tiene. Al terminar el leasing, el equipo vuelve sin inventario, sin respaldo y sin borrado: el riesgo queda en el disco y la auditoría se arma en Excel la noche anterior.</p>
+              </div>
+            </div>
+            <div class="industry__solution">
+              <h4><i data-lucide="lightbulb"></i> Solución digital</h4>
+              <ol><li>Inventario de activos (ITAM) con responsable, sede, serie y estado, actualizado en cada movimiento.</li><li>Mesa de ayuda remota y en sitio, más logística inversa: recojo, embalaje y retorno auditado al cierre del contrato.</li><li>Respaldo previo y borrado certificado del disco antes de devolver, revender o reasignar el equipo.</li></ol>
+            </div>
+            <div class="industry__targets">
+              <h4>Metas de diseño a 90 días</h4>
+              <dl><div><dt data-target>100%</dt><dd>equipos con custodio y sede asignados</dd></div><div><dt data-target>−55%</dt><dd>tiempo del inventario físico de activos</dd></div><div><dt data-target>100%</dt><dd>devoluciones con borrado certificado</dd></div></dl>
+              <p>Cifras de diseño comercial: el porcentaje se fija en el diagnóstico y se vuelve a medir con los datos reales de la operación a los 90 días.</p>
+            </div>
+            <div class="industry__foot">
+              <div><h4>Integraciones y equipos</h4><ul class="chips"><li><a class="chip" href="#integraciones" data-node="equipos">Equipos de operación</a></li></ul></div>
+              <div><h4>Líneas relacionadas</h4><ul class="chips"><li><a class="chip" href="#soporte-ti"><i data-lucide="headset"></i> Soporte y activos TI</a></li><li><a class="chip" href="#consultoria"><i data-lucide="target"></i> Consultoría de procesos</a></li></ul></div>
+              <a class="btn btn--primary" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Mi+industria%3A+Empresas+Corporativas+y+Arrendadoras+de+Equipos+%28Leasing+TI%29." target="_blank" rel="noopener" data-magnetic>Agendar diagnóstico</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <!-- ========== INTEGRACIONES ========== -->
+    <section class="section section--dark integrations" id="integraciones">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal>Integraciones</p>
+          <h2 class="section__title" data-split>Sistemas que <span class="gradient-text">conversan entre sí</span></h2>
+          <p class="section__subtitle" data-reveal data-delay="200">Selecciona un sistema para ver qué datos podría intercambiar. Las rutas son ejemplos; su alcance se define en el diagnóstico.</p>
+        </header>
+        <div class="hubmap">
+          <svg class="hubmap__wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path data-wire="erp" d="M28 16.7 C42 16.7 42 50 50 50"/><path class="wire-flow" data-wire="erp" d="M28 16.7 C42 16.7 42 50 50 50"/><path data-wire="pos" d="M28 50 C42 50 42 50 50 50"/><path class="wire-flow" data-wire="pos" d="M28 50 C42 50 42 50 50 50"/><path data-wire="sunat" d="M28 83.3 C42 83.3 42 50 50 50"/><path class="wire-flow" data-wire="sunat" d="M28 83.3 C42 83.3 42 50 50 50"/><path data-wire="whatsapp" d="M72 16.7 C58 16.7 58 50 50 50"/><path class="wire-flow" data-wire="whatsapp" d="M72 16.7 C58 16.7 58 50 50 50"/><path data-wire="planillas" d="M72 50 C58 50 58 50 50 50"/><path class="wire-flow" data-wire="planillas" d="M72 50 C58 50 58 50 50 50"/><path data-wire="equipos" d="M72 83.3 C58 83.3 58 50 50 50"/><path class="wire-flow" data-wire="equipos" d="M72 83.3 C58 83.3 58 50 50 50"/></svg>
+          <div class="hubmap__hub" data-reveal="zoom">
+            <img class="logo__image" src="assets/img/logo-kipugia-blanco.png" width="168" height="56" alt="">
+            <span>Coordinación de flujos</span>
+          </div>
+          <button type="button" class="node node--l1" data-node="erp" aria-pressed="false" aria-controls="int-erp" data-reveal="left" data-delay="0"><i data-lucide="database"></i><span><strong>ERP</strong><small>Maestros y stock</small></span></button><button type="button" class="node node--l2" data-node="pos" aria-pressed="false" aria-controls="int-pos" data-reveal="left" data-delay="120"><i data-lucide="credit-card"></i><span><strong>POS</strong><small>Ventas y caja</small></span></button><button type="button" class="node node--l3" data-node="sunat" aria-pressed="false" aria-controls="int-sunat" data-reveal="left" data-delay="240"><i data-lucide="file-check-2"></i><span><strong>SUNAT</strong><small>Comprobantes y guías</small></span></button><button type="button" class="node node--r1" data-node="whatsapp" aria-pressed="false" aria-controls="int-whatsapp" data-reveal="right" data-delay="0"><i data-lucide="message-circle"></i><span><strong>WhatsApp</strong><small>Solicitudes y avisos</small></span></button><button type="button" class="node node--r2" data-node="planillas" aria-pressed="false" aria-controls="int-planillas" data-reveal="right" data-delay="120"><i data-lucide="table"></i><span><strong>Hojas de cálculo</strong><small>Reportes operativos</small></span></button><button type="button" class="node node--r3" data-node="equipos" aria-pressed="false" aria-controls="int-equipos" data-reveal="right" data-delay="240"><i data-lucide="scan-line"></i><span><strong>Equipos tecnológicos</strong><small>Lectura e impresión</small></span></button>
+        </div>
+        <div class="hubmap__details" aria-live="polite">
+          <article class="hubmap__detail" id="int-erp">
+              <div><h3>ERP</h3><p>Intercambio de datos y automatización de reportes entre los sistemas que usa tu equipo.</p></div>
+              <div><h4>Ejemplo de intercambio</h4><p>El ERP podría compartir artículos y existencias con el almacén.</p></div>
+            </article><article class="hubmap__detail" id="int-pos">
+              <div><h3>POS</h3><p>Caja, inventario y operaciones de venta con información compartida.</p></div>
+              <div><h4>Ejemplo de intercambio</h4><p>Una venta de caja podría descontar existencias para mantener el inventario al día.</p></div>
+            </article><article class="hubmap__detail" id="int-sunat">
+              <div><h3>SUNAT</h3><p>Facturación electrónica y guías de remisión conectadas al flujo de atención o despacho.</p></div>
+              <div><h4>Ejemplo de intercambio</h4><p>Un despacho podría aportar los datos necesarios para emitir una guía electrónica.</p></div>
+            </article><article class="hubmap__detail" id="int-whatsapp">
+              <div><h3>WhatsApp</h3><p>Pedidos, citas, cobranza y soporte mediante agentes y mensajes según el proceso.</p></div>
+              <div><h4>Ejemplo de intercambio</h4><p>Una consulta por WhatsApp podría convertirse en una solicitud para el equipo de atención.</p></div>
+            </article><article class="hubmap__detail" id="int-planillas">
+              <div><h3>Hojas de cálculo</h3><p>Intercambio de datos y automatización de reportes entre los sistemas que usa tu equipo.</p></div>
+              <div><h4>Ejemplo de intercambio</h4><p>El flujo podría consolidar movimientos de operación en una hoja de cálculo para revisión.</p></div>
+            </article><article class="hubmap__detail" id="int-equipos">
+              <div><h3>Equipos tecnológicos</h3><p>Códigos QR, lectores, impresoras térmicas y equipos según la necesidad operativa.</p></div>
+              <div><h4>Ejemplo de intercambio</h4><p>Un lector de códigos podría identificar un lote y una impresora generar su etiqueta.</p></div>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DEMOSTRACIONES ========== -->
+    <section class="section demos" id="demostraciones">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal>Demostraciones de software</p>
+          <h2 class="section__title" data-split>Prueba cómo <span class="gradient-text">se recorre</span> cada flujo</h2>
+          <p class="section__subtitle" data-reveal data-delay="200">Todos los datos son ficticios y las acciones se simulan en esta página.</p>
+        </header>
+        <div class="demos__tabs" role="tablist" aria-label="Elegir demostración" data-reveal>
+          <button type="button" role="tab" id="tab-demo-wms" aria-controls="demo-wms">WMS</button><button type="button" role="tab" id="tab-demo-ia" aria-controls="demo-ia">Automatización e IA</button><button type="button" role="tab" id="tab-demo-itam" aria-controls="demo-itam">Activos TI</button>
+        </div>
+        <div data-reveal="zoom">
+          <div class="demo" id="demo-wms" role="tabpanel" aria-labelledby="tab-demo-wms">
+            <div class="app">
+              <div class="app__bar"><span class="app__dots" aria-hidden="true"><i></i><i></i><i></i></span><strong><i data-lucide="warehouse"></i>KIPUGIA WMS</strong><span class="app__tag">Datos ficticios</span></div>
+              <div class="app__layout">
+                <aside class="app__side">
+                  <h3>Del ingreso al despacho</h3>
+                  <ol class="demo__steps"><li><span>1</span>Recepción</li><li><span>2</span>Identificación</li><li><span>3</span>Picking</li><li><span>4</span>Despacho</li></ol>
+                  <a class="demo__link" href="#industrias" data-industry="importadoras-y-distribuidoras">Ver ficha de distribución mayorista <i data-lucide="arrow-right"></i></a>
+                </aside>
+                <div class="app__main">
+                  <div class="demo__screen" data-next="Registrar recepción">
+                  <div class="demo__heading"><h4 tabindex="-1">Recibir el lote</h4><span class="demo__status">Ingreso pendiente</span></div>
+                  <p class="demo__intro">El almacén comprueba el ingreso y reserva una ubicación para los artículos recibidos.</p>
+                  <div class="app__grid app__grid--wms"><section class="ui-card "><header><span><i data-lucide="map"></i>Mapa del almacén</span></header><div class="rack-grid"><span class="rack rack--used">A-01</span><span class="rack rack--used">A-02</span><span class="rack rack--reserved">A-03</span><span class="rack">A-04</span><span class="rack rack--used">A-05</span><span class="rack rack--used">A-06</span><span class="rack">A-07</span><span class="rack rack--used">A-08</span><span class="rack">A-09</span><span class="rack">A-10</span><span class="rack rack--used">A-11</span><span class="rack">A-12</span></div><p class="ui-legend rack-key--reserved">Ubicación reservada</p></section><section class="ui-card ui-card--device"><header><span><i data-lucide="smartphone"></i>Lector móvil</span></header><div class="handheld"><div class="ui-barcode"></div><code>DEMO-BC-1042</code><p>Etiqueta pendiente de lectura</p></div></section><section class="ui-card ui-card--wide"><header><span><i data-lucide="clipboard-list"></i>Registro de almacén</span><code>LT-DEMO-024</code></header><dl class="ui-rows"><div><dt>Artículo</dt><dd>Kit de embalaje ficticio</dd></div><div><dt>Cantidad</dt><dd>12 unidades</dd></div><div><dt>Ubicación prevista</dt><dd>Pasillo A · estante 03</dd></div></dl><div class="ui-meter"><span>Unidades verificadas</span><b>0 de 12</b><i style="--p:0.0"></i></div></section></div>
+                </div><div class="demo__screen" data-next="Simular lectura">
+                  <div class="demo__heading"><h4 tabindex="-1">Identificar por código de barras</h4><span class="demo__status">Recepción registrada</span></div>
+                  <p class="demo__intro">El lector simulado vincula la etiqueta del lote con el artículo y su ubicación.</p>
+                  <div class="app__grid app__grid--wms"><section class="ui-card "><header><span><i data-lucide="map"></i>Mapa del almacén</span></header><div class="rack-grid"><span class="rack rack--used">A-01</span><span class="rack rack--used">A-02</span><span class="rack rack--stored">A-03</span><span class="rack">A-04</span><span class="rack rack--used">A-05</span><span class="rack rack--used">A-06</span><span class="rack">A-07</span><span class="rack rack--used">A-08</span><span class="rack">A-09</span><span class="rack">A-10</span><span class="rack rack--used">A-11</span><span class="rack">A-12</span></div><p class="ui-legend rack-key--stored">Lote ubicado</p></section><section class="ui-card ui-card--device"><header><span><i data-lucide="smartphone"></i>Lector móvil</span></header><div class="handheld"><div class="ui-barcode is-scanning"></div><code>DEMO-BC-1042</code><p>Etiqueta lista para escanear</p></div></section><section class="ui-card ui-card--wide"><header><span><i data-lucide="clipboard-list"></i>Registro de almacén</span><code>LT-DEMO-024</code></header><dl class="ui-rows"><div><dt>Lote recibido</dt><dd>LT-DEMO-024</dd></div><div><dt>Ubicación asignada</dt><dd>A-03</dd></div><div><dt>Código de barras</dt><dd>DEMO-BC-1042</dd></div></dl><div class="ui-meter"><span>Unidades verificadas</span><b>0 de 12</b><i style="--p:0.0"></i></div></section></div>
+                </div><div class="demo__screen" data-next="Confirmar picking">
+                  <div class="demo__heading"><h4 tabindex="-1">Preparar el pedido</h4><span class="demo__status">Código validado</span></div>
+                  <p class="demo__intro">Con el lote identificado, el sistema indica dónde recoger las 12 unidades del pedido de prueba.</p>
+                  <div class="app__grid app__grid--wms"><section class="ui-card "><header><span><i data-lucide="map"></i>Mapa del almacén</span></header><div class="rack-grid"><span class="rack rack--used">A-01</span><span class="rack rack--used">A-02</span><span class="rack rack--picking">A-03</span><span class="rack">A-04</span><span class="rack rack--used">A-05</span><span class="rack rack--used">A-06</span><span class="rack">A-07</span><span class="rack rack--used">A-08</span><span class="rack">A-09</span><span class="rack">A-10</span><span class="rack rack--used">A-11</span><span class="rack">A-12</span></div><p class="ui-legend rack-key--picking">Recoger aquí</p></section><section class="ui-card ui-card--device"><header><span><i data-lucide="smartphone"></i>Lector móvil</span></header><div class="handheld"><strong class="ui-big">A-03</strong><code>12 unidades</code><p>Ubicación de recogida</p></div></section><section class="ui-card ui-card--wide"><header><span><i data-lucide="clipboard-list"></i>Registro de almacén</span><code>LT-DEMO-024</code></header><dl class="ui-rows"><div><dt>Pedido</dt><dd>PED-DEMO-016</dd></div><div><dt>Recoger en</dt><dd>A-03</dd></div><div><dt>Unidades solicitadas</dt><dd>12</dd></div></dl><div class="ui-meter"><span>Unidades verificadas</span><b>0 de 12</b><i style="--p:0.0"></i></div></section></div>
+                </div><div class="demo__screen" data-next="Confirmar despacho">
+                  <div class="demo__heading"><h4 tabindex="-1">Revisar la salida</h4><span class="demo__status">Picking confirmado</span></div>
+                  <p class="demo__intro">El pedido quedó preparado. Confirma el despacho para registrar la salida y ver la guía de ejemplo.</p>
+                  <div class="app__grid app__grid--wms"><section class="ui-card "><header><span><i data-lucide="map"></i>Mapa del almacén</span></header><div class="rack-grid"><span class="rack rack--used">A-01</span><span class="rack rack--used">A-02</span><span class="rack rack--ready">A-03</span><span class="rack">A-04</span><span class="rack rack--used">A-05</span><span class="rack rack--used">A-06</span><span class="rack">A-07</span><span class="rack rack--used">A-08</span><span class="rack">A-09</span><span class="rack">A-10</span><span class="rack rack--used">A-11</span><span class="rack">A-12</span></div><p class="ui-legend rack-key--ready">Pedido preparado</p></section><section class="ui-card ui-card--device"><header><span><i data-lucide="smartphone"></i>Lector móvil</span></header><div class="handheld"><strong class="ui-big">12/12</strong><code>PED-DEMO-016</code><p>Pedido listo para salida</p></div></section><section class="ui-card ui-card--wide"><header><span><i data-lucide="clipboard-list"></i>Registro de almacén</span><code>LT-DEMO-024</code></header><dl class="ui-rows"><div><dt>Pedido preparado</dt><dd>PED-DEMO-016</dd></div><div><dt>Unidades verificadas</dt><dd>12 de 12</dd></div><div><dt>Salida</dt><dd>Pendiente de confirmación</dd></div></dl><div class="ui-meter"><span>Unidades verificadas</span><b>12 de 12</b><i style="--p:1.0"></i></div></section></div>
+                </div><div class="demo__screen" data-next="">
+                  <div class="demo__heading"><h4 tabindex="-1">Despacho registrado</h4><span class="demo__status">Simulación completada</span></div>
+                  <p class="demo__intro">Las 12 unidades salieron del inventario de prueba y quedó un registro de la operación.</p>
+                  <div class="app__grid app__grid--wms"><section class="ui-card "><header><span><i data-lucide="map"></i>Mapa del almacén</span></header><div class="rack-grid"><span class="rack rack--used">A-01</span><span class="rack rack--used">A-02</span><span class="rack rack--empty">A-03</span><span class="rack">A-04</span><span class="rack rack--used">A-05</span><span class="rack rack--used">A-06</span><span class="rack">A-07</span><span class="rack rack--used">A-08</span><span class="rack">A-09</span><span class="rack">A-10</span><span class="rack rack--used">A-11</span><span class="rack">A-12</span></div><p class="ui-legend rack-key--empty">Stock descontado</p></section><section class="ui-card ui-card--device"><header><span><i data-lucide="smartphone"></i>Lector móvil</span></header><div class="handheld"><span class="ui-ok"><i data-lucide="check"></i></span><code>GUIA-DEMO-006</code><p>Salida confirmada</p></div></section><section class="ui-card ui-card--wide"><header><span><i data-lucide="clipboard-list"></i>Registro de almacén</span><code>LT-DEMO-024</code></header><dl class="ui-rows"><div><dt>Pedido</dt><dd>PED-DEMO-016</dd></div><div><dt>Guía simulada</dt><dd>GUIA-DEMO-006</dd></div><div><dt>Unidades despachadas</dt><dd>12 de 12</dd></div></dl><div class="ui-meter"><span>Unidades verificadas</span><b>12 de 12</b><i style="--p:1.0"></i></div></section></div>
+                </div>
+                  <div class="demo__controls">
+                    <button type="button" class="btn btn--primary btn--sm" data-demo="next"></button>
+                    <button type="button" class="demo__btn" data-demo="back">Anterior</button>
+                    <button type="button" class="demo__btn" data-demo="reset">Reiniciar</button>
+                  </div>
+                  <p class="sr-only" role="status"></p>
+                </div>
+              </div>
+            </div>
+          </div><div class="demo" id="demo-ia" role="tabpanel" aria-labelledby="tab-demo-ia">
+            <div class="app">
+              <div class="app__bar"><span class="app__dots" aria-hidden="true"><i></i><i></i><i></i></span><strong><i data-lucide="bot"></i>KIPUGIA Agentes</strong><span class="app__tag">Datos ficticios</span></div>
+              <div class="app__layout">
+                <aside class="app__side">
+                  <h3>De una consulta a una respuesta</h3>
+                  <ol class="demo__steps"><li><span>1</span>Solicitud</li><li><span>2</span>Procesamiento</li><li><span>3</span>Resultado</li></ol>
+                  <a class="demo__link" href="#industrias" data-industry="gimnasios-y-centros-deportivos">Ver ficha de deporte y membresías <i data-lucide="arrow-right"></i></a>
+                </aside>
+                <div class="app__main">
+                  <div class="demo__screen" data-next="Simular recepción">
+                  <div class="demo__heading"><h4 tabindex="-1">Recibir la consulta</h4><span class="demo__status">Canal de práctica</span></div>
+                  <p class="demo__intro">Una persona ficticia consulta por WhatsApp el importe y la fecha de su próxima cuota.</p>
+                  <div class="app__grid app__grid--ia"><div class="ui-phone"><div class="phone"><div class="phone__bar"><span><i data-lucide="bot"></i></span><div><b>Asistente KIPUGIA</b><small>WhatsApp simulado</small></div></div><div class="phone__chat"><p class="bubble bubble--in">Hola, ¿cuánto debo por mi membresía y cuándo vence?<time>10:24</time></p></div></div></div><section class="ui-card "><header><span><i data-lucide="workflow"></i>Flujo del agente</span></header><ol class="flow"><li class="is-current"><i data-lucide="inbox"></i><span>Mensaje recibido</span></li><li class=""><i data-lucide="sparkles"></i><span>Intención detectada</span></li><li class=""><i data-lucide="database"></i><span>Datos consultados</span></li><li class=""><i data-lucide="file-check-2"></i><span>Borrador listo</span></li></ol></section><section class="ui-card "><header><span><i data-lucide="file-text"></i>Registro de la solicitud</span><code>CHAT-DEMO-031</code></header><dl class="ui-rows"><div><dt>Canal</dt><dd>WhatsApp simulado</dd></div><div><dt>Contacto</dt><dd>Cliente de prueba</dd></div><div><dt>Solicitud</dt><dd>Pendiente de ingreso</dd></div></dl></section></div>
+                </div><div class="demo__screen" data-next="Procesar solicitud">
+                  <div class="demo__heading"><h4 tabindex="-1">Interpretar la solicitud</h4><span class="demo__status">Solicitud recibida</span></div>
+                  <p class="demo__intro">El agente de ejemplo detecta el motivo y busca datos en un registro ficticio de membresías.</p>
+                  <div class="app__grid app__grid--ia"><div class="ui-phone"><div class="phone"><div class="phone__bar"><span><i data-lucide="bot"></i></span><div><b>Asistente KIPUGIA</b><small>WhatsApp simulado</small></div></div><div class="phone__chat"><p class="bubble bubble--in">Hola, ¿cuánto debo por mi membresía y cuándo vence?<time>10:24</time></p><p class="bubble bubble--typing" aria-label="Preparando respuesta"><b></b><b></b><b></b></p></div></div></div><section class="ui-card "><header><span><i data-lucide="workflow"></i>Flujo del agente</span></header><ol class="flow"><li class="is-done"><i data-lucide="inbox"></i><span>Mensaje recibido</span></li><li class="is-current"><i data-lucide="sparkles"></i><span>Intención detectada</span></li><li class=""><i data-lucide="database"></i><span>Datos consultados</span></li><li class=""><i data-lucide="file-check-2"></i><span>Borrador listo</span></li></ol></section><section class="ui-card "><header><span><i data-lucide="file-text"></i>Registro de la solicitud</span><code>CHAT-DEMO-031</code></header><dl class="ui-rows"><div><dt>Intención</dt><dd>Consulta de cuota</dd></div><div><dt>Búsqueda</dt><dd>Registro ficticio de membresías</dd></div><div><dt>Proceso</dt><dd>Preparado para consultar</dd></div></dl></section></div>
+                </div><div class="demo__screen" data-next="Generar respuesta">
+                  <div class="demo__heading"><h4 tabindex="-1">Preparar la respuesta</h4><span class="demo__status">Datos encontrados</span></div>
+                  <p class="demo__intro">La consulta devuelve el importe y el vencimiento de ejemplo. El agente puede redactar una respuesta para revisión.</p>
+                  <div class="app__grid app__grid--ia"><div class="ui-phone"><div class="phone"><div class="phone__bar"><span><i data-lucide="bot"></i></span><div><b>Asistente KIPUGIA</b><small>WhatsApp simulado</small></div></div><div class="phone__chat"><p class="bubble bubble--in">Hola, ¿cuánto debo por mi membresía y cuándo vence?<time>10:24</time></p><p class="bubble bubble--typing" aria-label="Preparando respuesta"><b></b><b></b><b></b></p></div></div></div><section class="ui-card "><header><span><i data-lucide="workflow"></i>Flujo del agente</span></header><ol class="flow"><li class="is-done"><i data-lucide="inbox"></i><span>Mensaje recibido</span></li><li class="is-done"><i data-lucide="sparkles"></i><span>Intención detectada</span></li><li class="is-current"><i data-lucide="database"></i><span>Datos consultados</span></li><li class=""><i data-lucide="file-check-2"></i><span>Borrador listo</span></li></ol></section><section class="ui-card "><header><span><i data-lucide="file-text"></i>Registro de la solicitud</span><code>CHAT-DEMO-031</code></header><dl class="ui-rows"><div><dt>Cuota de prueba</dt><dd>S/ 85,00</dd></div><div><dt>Vencimiento simulado</dt><dd>18 de junio</dd></div><div><dt>Entrega</dt><dd>Vista previa local</dd></div></dl></section></div>
+                </div><div class="demo__screen" data-next="">
+                  <div class="demo__heading"><h4 tabindex="-1">Respuesta generada</h4><span class="demo__status">Simulación completada</span></div>
+                  <p class="demo__intro">El resultado queda como borrador dentro de la demostración.</p>
+                  <div class="app__grid app__grid--ia"><div class="ui-phone"><div class="phone"><div class="phone__bar"><span><i data-lucide="bot"></i></span><div><b>Asistente KIPUGIA</b><small>WhatsApp simulado</small></div></div><div class="phone__chat"><p class="bubble bubble--in">Hola, ¿cuánto debo por mi membresía y cuándo vence?<time>10:24</time></p><p class="bubble bubble--out"><small>Borrador sin enviar</small>Tu cuota de ejemplo es de S/ 85,00 y vence el 18 de junio.<time>10:24</time></p></div></div></div><section class="ui-card "><header><span><i data-lucide="workflow"></i>Flujo del agente</span></header><ol class="flow"><li class="is-done"><i data-lucide="inbox"></i><span>Mensaje recibido</span></li><li class="is-done"><i data-lucide="sparkles"></i><span>Intención detectada</span></li><li class="is-done"><i data-lucide="database"></i><span>Datos consultados</span></li><li class="is-done"><i data-lucide="file-check-2"></i><span>Borrador listo</span></li></ol></section><section class="ui-card "><header><span><i data-lucide="file-text"></i>Registro de la solicitud</span><code>CHAT-DEMO-031</code></header><dl class="ui-rows"><div><dt>Intención resuelta</dt><dd>Consulta de cuota</dd></div><div><dt>Resultado</dt><dd>Borrador generado</dd></div><div><dt>Mensaje real</dt><dd>Sin envío</dd></div></dl></section></div>
+                </div>
+                  <div class="demo__controls">
+                    <button type="button" class="btn btn--primary btn--sm" data-demo="next"></button>
+                    <button type="button" class="demo__btn" data-demo="back">Anterior</button>
+                    <button type="button" class="demo__btn" data-demo="reset">Reiniciar</button>
+                  </div>
+                  <p class="sr-only" role="status"></p>
+                </div>
+              </div>
+            </div>
+          </div><div class="demo" id="demo-itam" role="tabpanel" aria-labelledby="tab-demo-itam">
+            <div class="app">
+              <div class="app__bar"><span class="app__dots" aria-hidden="true"><i></i><i></i><i></i></span><strong><i data-lucide="laptop"></i>KIPUGIA Activos TI</strong><span class="app__tag">Datos ficticios</span></div>
+              <div class="app__layout">
+                <aside class="app__side">
+                  <h3>Del inventario al retorno</h3>
+                  <ol class="demo__steps"><li><span>1</span>Identificación</li><li><span>2</span>Actualización</li><li><span>3</span>Devolución</li></ol>
+                  <a class="demo__link" href="#industrias" data-industry="corporativos-y-leasing-ti">Ver ficha de activos y leasing TI <i data-lucide="arrow-right"></i></a>
+                </aside>
+                <div class="app__main">
+                  <div class="demo__screen" data-next="Identificar equipo">
+                  <div class="demo__heading"><h4 tabindex="-1">Identificar el equipo</h4><span class="demo__status">En uso</span></div>
+                  <p class="demo__intro">La etiqueta del equipo vincula el portátil al inventario y al custodio de prueba.</p>
+                  <div class="app__grid app__grid--itam"><section class="ui-card ui-card--wide"><header><span><i data-lucide="laptop"></i>Ficha del equipo</span><code>EQ-DEMO-042</code></header><div class="asset"><svg class="laptop" viewBox="0 0 240 150" aria-hidden="true"><rect x="42" y="10" width="156" height="104" rx="8" fill="#071B49"/><rect x="50" y="18" width="140" height="88" rx="3" fill="#0B2563"/><path d="M64 84l26-22 22 14 30-32 34 20" fill="none" stroke="#00C7D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 118h212l-10 16a8 8 0 0 1-7 4H31a8 8 0 0 1-7-4z" fill="#C9D8EA"/><rect x="98" y="118" width="44" height="6" rx="3" fill="#8FA6C4"/></svg><div><b>Portátil de prueba</b><code>SERIE-DEMO-042</code></div><span class="asset__qr" aria-hidden="true"></span></div><ol class="asset__states"><li class="is-current">En uso</li><li class="">Preparado para retorno</li><li class="">Devuelto</li></ol></section><section class="ui-card "><header><span><i data-lucide="clipboard-list"></i>Datos de custodia</span></header><dl class="ui-rows"><div><dt>Tipo</dt><dd>Portátil de prueba</dd></div><div><dt>Serie</dt><dd>SERIE-DEMO-042</dd></div><div><dt>Sede</dt><dd>Sede ficticia A</dd></div></dl></section><section class="ui-card "><header><span><i data-lucide="history"></i>Bitácora</span></header><ul class="log"><li><i data-lucide="map-pin"></i><span>Asignado en Sede ficticia A</span></li></ul></section></div>
+                </div><div class="demo__screen" data-next="Marcar preparado">
+                  <div class="demo__heading"><h4 tabindex="-1">Actualizar el estado</h4><span class="demo__status">Identificado</span></div>
+                  <p class="demo__intro">Con el equipo identificado, se confirma su preparación y se registra el nuevo estado de custodia.</p>
+                  <div class="app__grid app__grid--itam"><section class="ui-card ui-card--wide"><header><span><i data-lucide="laptop"></i>Ficha del equipo</span><code>EQ-DEMO-042</code></header><div class="asset"><svg class="laptop" viewBox="0 0 240 150" aria-hidden="true"><rect x="42" y="10" width="156" height="104" rx="8" fill="#071B49"/><rect x="50" y="18" width="140" height="88" rx="3" fill="#0B2563"/><path d="M64 84l26-22 22 14 30-32 34 20" fill="none" stroke="#00C7D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 118h212l-10 16a8 8 0 0 1-7 4H31a8 8 0 0 1-7-4z" fill="#C9D8EA"/><rect x="98" y="118" width="44" height="6" rx="3" fill="#8FA6C4"/></svg><div><b>Portátil de prueba</b><code>SERIE-DEMO-042</code></div><span class="asset__qr" aria-hidden="true"></span></div><ol class="asset__states"><li class="is-current">En uso</li><li class="">Preparado para retorno</li><li class="">Devuelto</li></ol></section><section class="ui-card "><header><span><i data-lucide="clipboard-list"></i>Datos de custodia</span></header><dl class="ui-rows"><div><dt>Custodio</dt><dd>Operador de prueba</dd></div><div><dt>Registro de preparación</dt><dd>REV-DEMO-018</dd></div><div><dt>Estado previsto</dt><dd>Preparado para retorno</dd></div></dl></section><section class="ui-card "><header><span><i data-lucide="history"></i>Bitácora</span></header><ul class="log"><li class=is-new><i data-lucide="scan-line"></i><span>Equipo identificado por etiqueta</span></li><li><i data-lucide="map-pin"></i><span>Asignado en Sede ficticia A</span></li></ul></section></div>
+                </div><div class="demo__screen" data-next="Registrar devolución">
+                  <div class="demo__heading"><h4 tabindex="-1">Validar el retorno</h4><span class="demo__status">Preparado para retorno</span></div>
+                  <p class="demo__intro">Se coteja el identificador con el acta simulada antes de cerrar la cadena de custodia.</p>
+                  <div class="app__grid app__grid--itam"><section class="ui-card ui-card--wide"><header><span><i data-lucide="laptop"></i>Ficha del equipo</span><code>EQ-DEMO-042</code></header><div class="asset"><svg class="laptop" viewBox="0 0 240 150" aria-hidden="true"><rect x="42" y="10" width="156" height="104" rx="8" fill="#071B49"/><rect x="50" y="18" width="140" height="88" rx="3" fill="#0B2563"/><path d="M64 84l26-22 22 14 30-32 34 20" fill="none" stroke="#00C7D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 118h212l-10 16a8 8 0 0 1-7 4H31a8 8 0 0 1-7-4z" fill="#C9D8EA"/><rect x="98" y="118" width="44" height="6" rx="3" fill="#8FA6C4"/></svg><div><b>Portátil de prueba</b><code>SERIE-DEMO-042</code></div><span class="asset__qr" aria-hidden="true"></span></div><ol class="asset__states"><li class="is-done">En uso</li><li class="is-current">Preparado para retorno</li><li class="">Devuelto</li></ol></section><section class="ui-card "><header><span><i data-lucide="clipboard-list"></i>Datos de custodia</span></header><dl class="ui-rows"><div><dt>Acta simulada</dt><dd>ACTA-DEMO-007</dd></div><div><dt>Recepción</dt><dd>Operador de prueba</dd></div><div><dt>Registro de auditoría</dt><dd>Pendiente de cierre</dd></div></dl></section><section class="ui-card "><header><span><i data-lucide="history"></i>Bitácora</span></header><ul class="log"><li class=is-new><i data-lucide="package-check"></i><span>Preparado para retorno · REV-DEMO-018</span></li><li><i data-lucide="scan-line"></i><span>Equipo identificado por etiqueta</span></li><li><i data-lucide="map-pin"></i><span>Asignado en Sede ficticia A</span></li></ul></section></div>
+                </div><div class="demo__screen" data-next="">
+                  <div class="demo__heading"><h4 tabindex="-1">Devolución auditada</h4><span class="demo__status">Devuelto</span></div>
+                  <p class="demo__intro">El acta ficticia y el cierre de custodia quedan asociados al equipo de prueba.</p>
+                  <div class="app__grid app__grid--itam"><section class="ui-card ui-card--wide"><header><span><i data-lucide="laptop"></i>Ficha del equipo</span><code>EQ-DEMO-042</code></header><div class="asset"><svg class="laptop" viewBox="0 0 240 150" aria-hidden="true"><rect x="42" y="10" width="156" height="104" rx="8" fill="#071B49"/><rect x="50" y="18" width="140" height="88" rx="3" fill="#0B2563"/><path d="M64 84l26-22 22 14 30-32 34 20" fill="none" stroke="#00C7D9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 118h212l-10 16a8 8 0 0 1-7 4H31a8 8 0 0 1-7-4z" fill="#C9D8EA"/><rect x="98" y="118" width="44" height="6" rx="3" fill="#8FA6C4"/></svg><div><b>Portátil de prueba</b><code>SERIE-DEMO-042</code></div><span class="asset__qr" aria-hidden="true"></span></div><ol class="asset__states"><li class="is-done">En uso</li><li class="is-done">Preparado para retorno</li><li class="is-current">Devuelto</li></ol></section><section class="ui-card "><header><span><i data-lucide="clipboard-list"></i>Datos de custodia</span></header><dl class="ui-rows"><div><dt>Acta simulada</dt><dd>ACTA-DEMO-007</dd></div><div><dt>Evento de auditoría</dt><dd>AUD-DEMO-002</dd></div><div><dt>Custodia</dt><dd>Cerrada en la simulación</dd></div></dl></section><section class="ui-card "><header><span><i data-lucide="history"></i>Bitácora</span></header><ul class="log"><li class=is-new><i data-lucide="shield-check"></i><span>Devolución auditada · ACTA-DEMO-007</span></li><li><i data-lucide="package-check"></i><span>Preparado para retorno · REV-DEMO-018</span></li><li><i data-lucide="scan-line"></i><span>Equipo identificado por etiqueta</span></li><li><i data-lucide="map-pin"></i><span>Asignado en Sede ficticia A</span></li></ul></section></div>
+                </div>
+                  <div class="demo__controls">
+                    <button type="button" class="btn btn--primary btn--sm" data-demo="next"></button>
+                    <button type="button" class="demo__btn" data-demo="back">Anterior</button>
+                    <button type="button" class="demo__btn" data-demo="reset">Reiniciar</button>
+                  </div>
+                  <p class="sr-only" role="status"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MÉTODO ========== -->
+    <section class="section section--dark process" id="metodologia">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal>Cómo trabajamos</p>
+          <h2 class="section__title" data-split>Del diagnóstico a la <span class="gradient-text">medición</span></h2>
+          <p class="section__subtitle" data-reveal data-delay="200">Partimos de cómo trabaja tu empresa. Acordamos qué mejorar y cómo medirlo en la operación.</p>
+        </header>
         <ol class="timeline" id="timeline">
-          <li class="timeline__step" data-reveal>
+          <li class="timeline__step" data-reveal data-delay="0">
             <span class="timeline__dot">1</span>
-            <h3>Diagnóstico</h3>
-            <p>Conversamos con tu equipo, levantamos el proceso actual y medimos dónde se pierde tiempo y dinero.</p>
-          </li>
-          <li class="timeline__step" data-reveal data-delay="100">
+            <h3>Diagnóstico y análisis de necesidades</h3>
+            <p>Revisamos el proceso actual, las herramientas y los datos disponibles para ubicar el cuello de botella y definir qué hace falta.</p>
+          </li><li class="timeline__step" data-reveal data-delay="120">
             <span class="timeline__dot">2</span>
-            <h3>Diseño de la solución</h3>
-            <p>Proponemos la solución con alcance, cronograma e inversión definidos. Sin sorpresas ni costos ocultos.</p>
-          </li>
-          <li class="timeline__step" data-reveal data-delay="200">
+            <h3>Diseño de la solución y planificación</h3>
+            <p>Priorizamos los cambios y definimos el alcance, los flujos, las integraciones y los indicadores del trabajo.</p>
+          </li><li class="timeline__step" data-reveal data-delay="240">
             <span class="timeline__dot">3</span>
-            <h3>Desarrollo ágil</h3>
-            <p>Entregamos avances cada dos semanas para que valides y veas resultados desde el inicio.</p>
-          </li>
-          <li class="timeline__step" data-reveal data-delay="300">
+            <h3>Implementación, validación y capacitación</h3>
+            <p>Configuramos la solución, comprobamos el flujo con el equipo y lo acompañamos para que pueda usarlo en su operación.</p>
+          </li><li class="timeline__step" data-reveal data-delay="360">
             <span class="timeline__dot">4</span>
-            <h3>Implementación y soporte</h3>
-            <p>Capacitamos a tu equipo, ponemos la solución en marcha y te acompañamos con soporte continuo.</p>
+            <h3>Seguimiento, medición y mejora continua</h3>
+            <p>Revisamos los indicadores acordados con datos de la operación e identificamos qué conviene ajustar.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- ========== PROYECTOS / PORTAFOLIO ========== -->
-    <section class="section projects" id="proyectos">
-      <div class="container">
-        <header class="section__head" data-reveal>
-          <p class="eyebrow">Portafolio</p>
-          <h2 class="section__title">Soluciones que <span class="gradient-text">podemos construir</span></h2>
-          <p class="section__subtitle">Proyectos demostrativos que muestran cómo aplicamos la tecnología a los retos diarios de una empresa.</p>
-        </header>
-
-        <div class="filters" role="tablist" aria-label="Filtrar proyectos" data-reveal>
-          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
-          <button class="filter" data-filter="logistica" role="tab" aria-selected="false">Logística</button>
-          <button class="filter" data-filter="automatizacion" role="tab" aria-selected="false">Automatización</button>
-          <button class="filter" data-filter="consultoria" role="tab" aria-selected="false">Consultoría</button>
-          <button class="filter" data-filter="apps" role="tab" aria-selected="false">Apps & IA</button>
-          <button class="filter" data-filter="bi" role="tab" aria-selected="false">BI</button>
-        </div>
-
-        <!-- Imágenes de ejemplo (picsum.photos): reemplazar por las reales en assets/img/projects/ -->
-        <div class="projects__grid" id="projectsGrid">
-          <article class="project" data-category="logistica" data-reveal>
-            <img src="https://picsum.photos/seed/kipugia-wms/800/600" alt="Sistema de gestión de almacenes" loading="lazy" width="800" height="600">
-            <div class="project__info">
-              <span class="project__tag">Software logístico</span>
-              <h3>Sistema WMS para distribuidora</h3>
-              <p>Ubicaciones, lotes y stock en tiempo real, con lectura de códigos desde el celular.</p>
-            </div>
-          </article>
-          <article class="project" data-category="automatizacion" data-reveal data-delay="100">
-            <img src="https://picsum.photos/seed/kipugia-rpa/800/600" alt="Automatización de procesos" loading="lazy" width="800" height="600">
-            <div class="project__info">
-              <span class="project__tag">Automatización</span>
-              <h3>Automatización de cobranzas</h3>
-              <p>Recordatorios automáticos por WhatsApp y correo según el vencimiento de cada factura.</p>
-            </div>
-          </article>
-          <article class="project" data-category="consultoria" data-reveal data-delay="200">
-            <img src="https://picsum.photos/seed/kipugia-bpm/800/600" alt="Consultoría de procesos" loading="lazy" width="800" height="600">
-            <div class="project__info">
-              <span class="project__tag">Consultoría</span>
-              <h3>Rediseño de procesos operativos</h3>
-              <p>Levantamiento de procesos y propuesta de mejora con indicadores para medir el impacto.</p>
-            </div>
-          </article>
-          <article class="project" data-category="logistica" data-reveal>
-            <img src="https://picsum.photos/seed/kipugia-tms/800/600" alt="Gestión de flota y rutas" loading="lazy" width="800" height="600">
-            <div class="project__info">
-              <span class="project__tag">Software logístico</span>
-              <h3>Tracking de flota en tiempo real</h3>
-              <p>Seguimiento GPS de unidades, rutas planificadas y confirmación de entrega con foto y firma.</p>
-            </div>
-          </article>
-          <article class="project" data-category="apps" data-reveal data-delay="100">
-            <img src="https://picsum.photos/seed/kipugia-bot/800/600" alt="Agente de IA por WhatsApp" loading="lazy" width="800" height="600">
-            <div class="project__info">
-              <span class="project__tag">IA WhatsApp</span>
-              <h3>Asistente de ventas con IA</h3>
-              <p>Responde consultas, cotiza y registra pedidos por WhatsApp las 24 horas.</p>
-            </div>
-          </article>
-          <article class="project" data-category="bi" data-reveal data-delay="200">
-            <img src="https://picsum.photos/seed/kipugia-bi/800/600" alt="Dashboard de Business Intelligence" loading="lazy" width="800" height="600">
-            <div class="project__info">
-              <span class="project__tag">Business Intelligence</span>
-              <h3>Dashboard gerencial de KPIs</h3>
-              <p>Ventas, inventario y finanzas en un solo tablero que se actualiza automáticamente.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== NOSOTROS / POR QUÉ ========== -->
-    <section class="section section--dark about" id="nosotros">
+    <!-- ========== NOSOTROS ========== -->
+    <section class="section about" id="nosotros">
       <div class="container about__inner">
-        <div class="about__media" data-reveal>
-          <img src="https://picsum.photos/seed/kipugia-team/900/1000" alt="Equipo KIPUGIA" loading="lazy" width="900" height="1000">
-          <div class="about__badge">
-            <strong>1</strong><span>aliado para toda<br>tu tecnología</span>
-          </div>
+        <div class="about__media" data-reveal="left">
+          <img src="assets/img/fotos/nosotros.jpg" width="1100" height="1100" loading="lazy" alt="Profesionales trabajando en una oficina de tecnología">
         </div>
-
         <div class="about__content">
-          <p class="eyebrow" data-reveal>¿Por qué KIPUGIA?</p>
-          <h2 class="section__title" data-reveal>Confiables, precisos e <span class="gradient-text">innovadores</span></h2>
-          <p class="section__subtitle" data-reveal>Somos una empresa peruana de tecnología que nace para acercar a las empresas soluciones que antes solo estaban al alcance de las grandes corporaciones: software a medida, automatización e inteligencia artificial, con trato cercano y precios justos.</p>
-
+          <p class="eyebrow" data-reveal>Nosotros</p>
+          <h2 class="section__title" data-split>Somos <span class="gradient-text">KIPUGIA</span></h2>
+          <p class="section__subtitle" data-reveal>Ayudamos a empresas en Perú a transformar y optimizar sus operaciones con software, automatización, consultoría y soporte tecnológico.</p>
+          <p class="section__subtitle" data-reveal data-delay="100">Partimos del proceso que necesitas mejorar y reunimos las capacidades que requiere tu operación, desde el inventario y la atención hasta la gestión de activos TI.</p>
           <ul class="features">
-            <li class="feature" data-reveal>
-              <i data-lucide="shield-check"></i>
-              <div><h3>Confiable</h3><p>Contratos claros, entregas por etapas y comunicación directa con quien desarrolla tu solución.</p></div>
-            </li>
-            <li class="feature" data-reveal data-delay="100">
-              <i data-lucide="crosshair"></i>
-              <div><h3>Preciso</h3><p>Primero entendemos tu proceso; luego construimos solo lo que necesitas, sin funciones de relleno.</p></div>
-            </li>
-            <li class="feature" data-reveal data-delay="200">
-              <i data-lucide="sparkles"></i>
-              <div><h3>Innovador</h3><p>Aplicamos IA, automatización y nube de forma práctica, donde generan valor real.</p></div>
-            </li>
+            <li class="feature" data-reveal="right" data-delay="0"><i data-lucide="truck"></i>
+              <div><h3><a href="#software-logistico">Software logístico</a></h3><p>Inventario, ubicaciones, picking y despacho con trazabilidad por códigos de barras o QR.</p></div></li><li class="feature" data-reveal="right" data-delay="90"><i data-lucide="bot"></i>
+              <div><h3><a href="#automatizacion-ia">Automatización e inteligencia artificial</a></h3><p>Agentes de IA en WhatsApp, automatización entre sistemas y reportes automáticos.</p></div></li><li class="feature" data-reveal="right" data-delay="180"><i data-lucide="target"></i>
+              <div><h3><a href="#consultoria">Consultoría de procesos</a></h3><p>Medimos el cuello de botella y priorizamos los cambios que se pueden medir en la operación.</p></div></li><li class="feature" data-reveal="right" data-delay="270"><i data-lucide="headset"></i>
+              <div><h3><a href="#soporte-ti">Soporte tecnológico y gestión de activos TI</a></h3><p>Mesa de ayuda, redes, hardware logístico y cierre ordenado de equipos en leasing.</p></div></li>
           </ul>
         </div>
       </div>
@@ -297,57 +675,45 @@
 
     <!-- ========== CTA ========== -->
     <section class="cta">
-      <div class="container cta__inner" data-reveal>
-        <h2>¿Listo para transformar tu empresa?</h2>
-        <p>Agenda una reunión gratuita y descubre cómo la tecnología puede impulsar tu operación.</p>
-        <a href="#contacto" class="btn btn--light" data-magnetic>Agendar reunión</a>
+      <div class="container cta__inner" data-reveal="zoom">
+        <h2>¿Qué proceso quieres mejorar?</h2>
+        <p>En una conversación inicial de 20 minutos revisamos qué quieres cambiar y qué datos tienes para orientar el siguiente paso.</p>
+        <a href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital." class="btn btn--light" target="_blank" rel="noopener" data-magnetic>Solicitar diagnóstico por WhatsApp</a>
       </div>
     </section>
 
     <!-- ========== CONTACTO ========== -->
     <section class="section contact" id="contacto">
       <div class="container contact__inner">
-        <div class="contact__info" data-reveal>
-          <p class="eyebrow">Contacto</p>
-          <h2 class="section__title">Hablemos de tu <span class="gradient-text">proyecto</span></h2>
-          <p class="section__subtitle">Cuéntanos qué necesitas y te responderemos en menos de 24 horas.</p>
-          <ul class="contact__list">
-            <li><i data-lucide="mail"></i> contacto@kipugia.com</li>
-            <li><i data-lucide="phone"></i> +51 900 000 000</li>
+        <div class="contact__info">
+          <p class="eyebrow" data-reveal>Contacto</p>
+          <h2 class="section__title" data-split>Solicita un <span class="gradient-text">diagnóstico</span></h2>
+          <p class="section__subtitle" data-reveal>Escríbenos por WhatsApp. Cada opción abre el chat con un mensaje sugerido.</p>
+          <ul class="chips contact__topics" data-reveal><li><a class="chip" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Me+interesa+revisar+inventario%2C+picking+o+despacho." target="_blank" rel="noopener">Inventario y despacho</a></li><li><a class="chip" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Me+interesa+revisar+automatizaci%C3%B3n+de+tareas+o+atenci%C3%B3n+con+IA." target="_blank" rel="noopener">Automatización e IA</a></li><li><a class="chip" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Me+interesa+revisar+mejora+de+procesos+e+indicadores+de+operaci%C3%B3n." target="_blank" rel="noopener">Procesos e indicadores</a></li><li><a class="chip" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital.+Me+interesa+revisar+soporte+tecnol%C3%B3gico+o+gesti%C3%B3n+de+activos+TI." target="_blank" rel="noopener">Soporte y activos TI</a></li></ul>
+          <ul class="contact__list" data-reveal>
+            <li><i data-lucide="phone"></i> +51 961 811 915</li>
             <li><i data-lucide="map-pin"></i> Lima, Perú</li>
           </ul>
         </div>
 
-        <form class="form" id="contactForm" novalidate data-reveal data-delay="150">
-          <div class="form__row">
-            <div class="field">
-              <input type="text" id="name" name="name" placeholder=" " required autocomplete="name">
-              <label for="name">Nombre</label>
-            </div>
-            <div class="field">
-              <input type="email" id="email" name="email" placeholder=" " required autocomplete="email">
-              <label for="email">Correo</label>
-            </div>
+        <form class="form" id="contactForm" data-phone="51961811915" novalidate data-reveal="right">
+          <div class="field">
+            <input type="text" id="name" name="name" placeholder=" " required autocomplete="name">
+            <label for="name">Nombre</label>
           </div>
           <div class="field">
             <select id="service" name="service" required>
               <option value="" disabled selected hidden></option>
-              <option>Software logístico</option>
-              <option>Automatización empresarial</option>
-              <option>Consultoría de procesos</option>
-              <option>Aplicaciones móviles</option>
-              <option>Agentes de IA por WhatsApp</option>
-              <option>Business Intelligence</option>
-              <option>Integraciones SUNAT</option>
+              <option>Software logístico</option><option>Automatización e inteligencia artificial</option><option>Consultoría de procesos</option><option>Soporte tecnológico y gestión de activos TI</option>
               <option>Otro</option>
             </select>
-            <label for="service">Servicio de interés</label>
+            <label for="service">Línea de interés</label>
           </div>
           <div class="field">
             <textarea id="message" name="message" rows="4" placeholder=" " required></textarea>
-            <label for="message">Mensaje</label>
+            <label for="message">¿Qué quieres mejorar?</label>
           </div>
-          <button type="submit" class="btn btn--primary btn--block" data-magnetic>Enviar mensaje</button>
+          <button type="submit" class="btn btn--primary btn--block" data-magnetic>Continuar en WhatsApp</button>
           <p class="form__status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -358,17 +724,12 @@
   <footer class="footer">
     <div class="container footer__inner">
       <div>
-        <a href="#inicio" class="logo logo--light" aria-label="KIPUGIA inicio">
-          <svg class="logo__mark" viewBox="0 0 64 72" aria-hidden="true"><use href="#kipugia-mark"/></svg>
-          <span class="logo__text">KIPUGI<span>A</span></span>
-        </a>
+        <a href="#inicio" class="logo logo--light" aria-label="KIPUGIA inicio"><img class="logo__image" src="assets/img/logo-kipugia-blanco.png" width="168" height="56" alt=""></a>
         <p class="footer__slogan">Tecnología que conecta y transforma.</p>
       </div>
       <nav aria-label="Pie de página">
         <ul class="footer__links">
-          <li><a href="#servicios">Servicios</a></li>
-          <li><a href="#proyectos">Proyectos</a></li>
-          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#lineas">Líneas</a></li><li><a href="#industrias">Industrias</a></li><li><a href="#integraciones">Integraciones</a></li><li><a href="#demostraciones">Demos</a></li><li><a href="#metodologia">Método</a></li><li><a href="#nosotros">Nosotros</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
@@ -376,33 +737,9 @@
     <p class="footer__copy">© <span id="year"></span> KIPUGIA. Todos los derechos reservados.</p>
   </footer>
 
-  <!-- WhatsApp flotante: cambiar el número -->
-  <a class="whatsapp" href="https://wa.me/51900000000" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <a class="whatsapp" href="https://wa.me/51961811915?text=Hola%2C+KIPUGIA.+Quisiera+agendar+un+diagn%C3%B3stico+digital." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
     <i data-lucide="message-circle"></i>
   </a>
-
-  <!-- Isotipo reutilizable (placeholder vectorial del logo; reemplazar por el SVG oficial) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <linearGradient id="kg-up" x1="0" y1="1" x2="1" y2="0">
-        <stop offset="0" stop-color="#087BC1"/><stop offset="1" stop-color="#0AAEF5"/>
-      </linearGradient>
-      <linearGradient id="kg-down" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#087BC1"/><stop offset="1" stop-color="#00C7D9"/>
-      </linearGradient>
-      <symbol id="kipugia-mark" viewBox="0 0 64 72">
-        <path d="M14 10v52" stroke="currentColor" stroke-width="5"/>
-        <circle cx="14" cy="9" r="7.5" fill="currentColor"/>
-        <circle cx="14" cy="63" r="7.5" fill="currentColor"/>
-        <circle cx="14" cy="36" r="8.5" fill="currentColor"/>
-        <circle cx="14" cy="36" r="3.5" fill="var(--logo-hole, #fff)"/>
-        <path d="M24 31 50 10" stroke="url(#kg-up)" stroke-width="6" stroke-linecap="round"/>
-        <path d="M24 41 50 62" stroke="url(#kg-down)" stroke-width="6" stroke-linecap="round"/>
-        <circle cx="52" cy="9" r="7.5" fill="#0AAEF5"/>
-        <circle cx="52" cy="63" r="7.5" fill="#00C7D9"/>
-      </symbol>
-    </defs>
-  </svg>
 
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script type="module" src="assets/js/main.js"></script>

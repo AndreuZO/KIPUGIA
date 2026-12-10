@@ -1,0 +1,26 @@
+        <section class="software-demo" id="demo-$id" aria-labelledby="demo-$id-title" data-demo>
+          <div class="software-demo__shell">
+            <header class="software-demo__top">
+              <h3 id="demo-$id-title">$title</h3>
+              <span class="software-demo__sample">Datos ficticios</span>
+            </header>
+            <div class="software-demo__body">
+              <aside class="software-demo__rail">
+                <div class="software-demo__progress" data-demo-progress hidden>
+                  <p class="software-demo__count" data-demo-count></p>
+                  <ol class="software-demo__steps" role="list" aria-label="Etapas de la demostración">$steps</ol>
+                </div>
+                <a class="text-link software-demo__link" href="$industry_url">$industry_text <span class="arrow" aria-hidden="true"></span></a>
+              </aside>
+              <div class="software-demo__content">
+                $screens
+                <div class="software-demo__controls" data-demo-controls hidden>
+                  <button class="button button--primary" type="button" data-demo-next></button>
+                  <button class="demo-utility" type="button" data-demo-back>Anterior</button>
+                  <button class="demo-utility" type="button" data-demo-reset>Reiniciar</button>
+                </div>
+                <p class="experience-announcement" role="status" data-demo-announcement></p>
+              </div>
+            </div>
+          </div>
+        </section>

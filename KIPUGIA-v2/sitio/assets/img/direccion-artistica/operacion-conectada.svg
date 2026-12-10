@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" role="img" aria-labelledby="oa-title oa-desc">
+  <title id="oa-title">Mapa de una operación empresarial conectada</title>
+  <desc id="oa-desc">Cuatro interfaces conceptuales de inventario, automatización, procesos y activos TI intercambian información con un núcleo operativo común.</desc>
+  <defs>
+    <radialGradient id="oa-field" cx=".5" cy=".46" r=".66">
+      <stop stop-color="#174475"/><stop offset=".65" stop-color="#0B3264"/><stop offset="1" stop-color="#071B49"/>
+    </radialGradient>
+    <linearGradient id="oa-panel" x2="0%" y2="100%">
+      <stop stop-color="#174475"/><stop offset=".45" stop-color="#0B3264"/><stop offset="1" stop-color="#071B49"/>
+    </linearGradient>
+    <linearGradient id="oa-face" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop stop-color="#174475"/><stop offset=".55" stop-color="#087BC1"/><stop offset="1" stop-color="#1F5380"/>
+    </linearGradient>
+    <linearGradient id="oa-edge" x2="0%" y2="100%">
+      <stop stop-color="#D3E4FF"/><stop offset="1" stop-color="#087BC1"/>
+    </linearGradient>
+    <pattern id="oa-grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M0 0h25M0 0v25" fill="none" stroke="#6E86AD" stroke-opacity=".22"/>
+    </pattern>
+    <filter id="oa-core-shadow" x="-.2" y="-.2" width="1.4" height="1.5">
+      <feDropShadow dx="0" dy="11" stdDeviation="9" flood-color="#071B49" flood-opacity=".95"/>
+    </filter>
+  </defs>
+
+  <g id="oa-superficie">
+    <path d="M15 14h706l24 24v409l-26 27H15Z" fill="url(#oa-field)" stroke="#6E86AD"/>
+    <path d="M15 14h706l24 24v409l-26 27H15Z" fill="url(#oa-grid)"/>
+    <path d="M15 49V14h36m669 0 25 25v21m0 387-26 27h-23M15 447v27h35" stroke="#D3E4FF" stroke-opacity=".7" fill="none"/>
+    <path d="M34 244h693M380 30v432m-145-296 145-80 145 80v154L380 400l-145-80Z" fill="none" stroke="#6E86AD" stroke-dasharray="2 6" opacity=".58"/>
+    <path d="M238 248 380 169l142 79-142 79Z" fill="#071B49" fill-opacity=".65" stroke="#52779C"/>
+  </g>
+
+  <g id="oa-trayectorias" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#087BC1" stroke-width="8" opacity=".42">
+      <path d="M239 123h42l44 46v39M521 123h-42l-44 46v39M239 365h42l44-46v-39M521 365h-42l-44-46v-39"/>
+    </g>
+    <g stroke="#00C7D9" stroke-width="2.5">
+      <path id="oa-ruta-inventario" d="M239 123h42l44 46v39"/>
+      <path id="oa-ruta-automatizacion" d="M521 123h-42l-44 46v39"/>
+      <path id="oa-ruta-procesos" d="M239 365h42l44-46v-39"/>
+      <path id="oa-ruta-activos" d="M521 365h-42l-44-46v-39"/>
+    </g>
+    <path d="M250 137h21l40 45m199-45h-21l-40 45M250 351h21l40-45m199 45h-21l-40-45" stroke="#D3E4FF" stroke-dasharray="3 6" opacity=".47"/>
+  </g>
+
+  <g id="oa-inventario">
+    <path d="M42 42h183l20 19v117H42Z" fill="#071B49" stroke="#087BC1" stroke-opacity=".6"/>
+    <path d="M36 35h183l20 19v117H36Z" fill="url(#oa-panel)" stroke="#6E86AD"/>
+    <path d="M36 68h203M37 36h182l17 17" fill="none" stroke="url(#oa-edge)"/>
+    <text x="49" y="58" fill="#FFFFFF" font-size="19" font-weight="700">Inventario</text>
+    <g id="oa-inventario-ubicaciones" stroke="#6E86AD" stroke-width=".9">
+      <rect x="50" y="83" width="105" height="60" rx="2" fill="#071B49"/>
+      <path d="M50 103h105m-105 20h105M85 83v60m35-60v60" fill="none"/>
+      <path d="M51 103h34v20H51zm69 20h34v19h-34z" fill="#087BC1" stroke="#00C7D9"/>
+      <path d="M58 91h18m18 0h19m16 0h18m-88 21h16m20 0h17m16 0h16m-85 18h16m19 0h16m19 0h18" stroke="#D3E4FF" opacity=".65"/>
+    </g>
+    <g id="oa-inventario-etiqueta">
+      <rect x="165" y="89" width="59" height="35" rx="2" fill="#EDF4FD"/>
+      <path d="M173 95v22m6-22v22m5-22v22m7-22v22m7-22v22m6-22v22m7-22v22m5-22v22" stroke="#071B49" stroke-width="1.9"/>
+      <path d="M166 109h57" stroke="#087BC1"/>
+      <text x="166" y="145" fill="#D3E4FF" font-size="12">A-03 · Lote</text>
+    </g>
+  </g>
+
+  <g id="oa-automatizacion">
+    <path d="M527 42h178l25 20v116H527Z" fill="#071B49" stroke="#087BC1" stroke-opacity=".6"/>
+    <path d="M521 35h178l25 20v116H521Z" fill="url(#oa-panel)" stroke="#6E86AD"/>
+    <path d="M521 68h203M522 36h177l22 18" fill="none" stroke="url(#oa-edge)"/>
+    <text x="534" y="58" fill="#FFFFFF" font-size="19" font-weight="700">Automatización</text>
+    <g id="oa-automatizacion-flujo">
+      <path d="M574 113h22m44 0h20v-18h14m-14 18v20h14" fill="none" stroke="#00C7D9" stroke-width="1.8"/>
+      <rect x="536" y="100" width="38" height="26" rx="3" fill="#174475" stroke="#6E86AD"/>
+      <path d="M543 107h24l-12 7Z" fill="none" stroke="#D3E4FF" stroke-width="1.4"/>
+      <path d="m618 91 22 22-22 22-22-22Z" fill="#087BC1" stroke="#00C7D9"/>
+      <path d="m610 113 5 5 11-11" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+      <rect x="674" y="84" width="34" height="22" rx="3" fill="#00CBA5"/>
+      <path d="m685 95 4 4 7-8" fill="none" stroke="#071B49" stroke-width="1.65"/>
+      <rect x="674" y="122" width="34" height="22" rx="3" fill="#174475" stroke="#6E86AD"/>
+      <path d="M682 130h18m-18 6h13" stroke="#D3E4FF"/>
+      <text x="537" y="151" fill="#D3E4FF" font-size="12">Solicitud</text>
+    </g>
+  </g>
+
+  <g id="oa-procesos">
+    <path d="M42 321h183l20 19v108H42Z" fill="#071B49" stroke="#087BC1" stroke-opacity=".6"/>
+    <path d="M36 314h183l20 19v108H36Z" fill="url(#oa-panel)" stroke="#6E86AD"/>
+    <path d="M36 346h203M37 315h182l17 17" fill="none" stroke="url(#oa-edge)"/>
+    <text x="49" y="337" fill="#FFFFFF" font-size="19" font-weight="700">Procesos</text>
+    <g id="oa-procesos-indicadores">
+      <path d="M50 365h110v55H50Z" fill="#071B49" stroke="#6E86AD"/>
+      <path d="M59 377h92m-92 13h92m-92 13h92M71 371v42m23-42v42m23-42v42m23-42v42" stroke="#435B80" stroke-width=".8"/>
+      <path d="m60 403 22-12 22 5 19-17 25 5" fill="none" stroke="#00C7D9" stroke-width="1.65"/>
+      <circle cx="123" cy="379" r="4" fill="#00CBA5"/>
+      <path d="M171 374h52m-52 13h44m-44 12h50" stroke="#D3E4FF" stroke-width="1.5"/>
+      <path d="M171 414h34" stroke="#00C7D9" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <g id="oa-activos">
+    <path d="M527 321h178l25 20v108H527Z" fill="#071B49" stroke="#087BC1" stroke-opacity=".6"/>
+    <path d="M521 314h178l25 20v107H521Z" fill="url(#oa-panel)" stroke="#6E86AD"/>
+    <path d="M521 346h203M522 315h177l22 18" fill="none" stroke="url(#oa-edge)"/>
+    <text x="534" y="337" fill="#FFFFFF" font-size="19" font-weight="700">Activos TI</text>
+    <g id="oa-activos-registro">
+      <rect x="538" y="366" width="72" height="43" rx="3" fill="#071B49" stroke="#6E86AD"/>
+      <rect x="544" y="373" width="60" height="27" fill="#174475" stroke="#52779C"/>
+      <path d="M534 414h81l-6 6h-68Z" fill="#174475" stroke="#6E86AD"/>
+      <path d="M551 382h46m-46 8h32" stroke="#D3E4FF" stroke-width="1.45"/>
+      <path d="M625 366h83v54h-83z" fill="#071B49" stroke="#6E86AD"/>
+      <path d="M625 382h83m-83 13h83m-63-29v54" stroke="#435B80"/>
+      <path d="M653 374h42m-42 15h34m-34 13h32" stroke="#D3E4FF" stroke-width="1.4"/>
+      <circle cx="635" cy="406" r="3.5" fill="#00CBA5"/>
+    </g>
+  </g>
+
+  <g id="oa-puertos" fill="#071B49" stroke="#00C7D9" stroke-width="2">
+    <circle cx="239" cy="123" r="4.5"/><circle cx="521" cy="123" r="4.5"/>
+    <circle cx="239" cy="365" r="4.5"/><circle cx="521" cy="365" r="4.5"/>
+  </g>
+  <g id="oa-estados" fill="#00CBA5">
+    <circle cx="281" cy="123" r="3.7"/><circle cx="479" cy="123" r="3.7"/>
+    <circle cx="281" cy="365" r="3.7"/><circle cx="479" cy="365" r="3.7"/>
+  </g>
+
+  <g id="oa-nucleo">
+    <g id="oa-nucleo-chasis" filter="url(#oa-core-shadow)">
+      <path d="m380 183 122 62-122 68-122-68Z" fill="#174475" stroke="#6E86AD"/>
+      <path d="M258 245v18l122 69v-19Z" fill="#071B49" stroke="#52779C"/>
+      <path d="M502 245v18l-122 69v-19Z" fill="#174475" stroke="#6E86AD"/>
+      <path d="m263 259 109 61m16 0 110-62" fill="none" stroke="#087BC1" stroke-width="2"/>
+      <path d="m380 160 114 60-114 64-114-64Z" fill="#174475" stroke="#6E86AD"/>
+      <path d="M266 220v19l114 63v-18Z" fill="#0B3264" stroke="#6E86AD"/>
+      <path d="M494 220v19l-114 63v-18Z" fill="#1F5380" stroke="#6E86AD"/>
+      <path d="m273 234 34 19m145 0 34-19" stroke="#00C7D9" stroke-width="2"/>
+      <path d="m380 142 110 60-110 63-110-63Z" fill="url(#oa-face)" stroke="#00C7D9" stroke-width="2.15"/>
+      <path d="m380 151 94 51-94 54-94-54Z" fill="#0B3264" stroke="#D3E4FF" stroke-opacity=".53"/>
+    </g>
+    <g id="oa-nucleo-circuito" fill="none" stroke="#00C7D9" stroke-width="1.5">
+      <path d="m380 164 69 38-69 39-69-39Z" stroke="#52779C"/>
+      <path d="m332 199 14-8 16 9m66-1-14-8-16 9m-55 15 16-9m59 9-16-9m-22-35v13m0 37v11"/>
+      <path d="m380 184 33 18-33 18-33-18Z" fill="#1F5380"/>
+      <path d="m380 192 19 10-19 10-19-10Z" fill="#00CBA5" stroke="#D3E4FF"/>
+      <circle cx="331" cy="199" r="2.9" fill="#071B49"/><circle cx="429" cy="199" r="2.9" fill="#071B49"/>
+    </g>
+    <g id="oa-nucleo-rotulo">
+      <path d="M311 339h138l8 8v28H303v-28Z" fill="#071B49" stroke="#6E86AD"/>
+      <path d="M344 339h72" stroke="#00C7D9" stroke-width="1.9"/>
+      <text x="380" y="363" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="700">Operación</text>
+    </g>
+  </g>
+  <!-- La ilustración base queda visible desde el primer fotograma. -->
+  <g aria-hidden="true" pointer-events="none" fill="none" stroke="#00C7D9" stroke-linecap="round" stroke-linejoin="round">
+    <path id="oa-activar-nucleo" opacity="0" stroke-width="3"
+      d="m380 142 110 60-110 63-110-63Z M332 199l14-8 16 9m66-1-14-8-16 9m-55 15 16-9m59 9-16-9m-22-35v13m0 37v11"/>
+    <path id="oa-activar-inventario" opacity="0" stroke-width="2.6" d="M36 68V35h183l20 19v69"/>
+    <path id="oa-activar-automatizacion" opacity="0" stroke-width="2.6" d="M521 123V35h178l25 20v13"/>
+    <path id="oa-activar-procesos" opacity="0" stroke-width="2.6" d="M36 346v-32h183l20 19v32"/>
+    <path id="oa-activar-activos" opacity="0" stroke-width="2.6" d="M521 365v-51h178l25 20v12"/>
+    <g stroke="#00CBA5" stroke-width="4" opacity="0" id="oa-activar-estados">
+      <circle cx="281" cy="123" r="6.6"/><circle cx="479" cy="123" r="6.6"/>
+      <circle cx="281" cy="365" r="6.6"/><circle cx="479" cy="365" r="6.6"/>
+    </g>
+    <g stroke="#00CBA5" stroke-width="4">
+      <use href="#oa-ruta-inventario" id="oa-trazo-inventario" opacity="0"/>
+      <use href="#oa-ruta-automatizacion" id="oa-trazo-automatizacion" opacity="0"/>
+      <use href="#oa-ruta-procesos" id="oa-trazo-procesos" opacity="0"/>
+      <use href="#oa-ruta-activos" id="oa-trazo-activos" opacity="0"/>
+    </g>
+  </g>
+</svg>

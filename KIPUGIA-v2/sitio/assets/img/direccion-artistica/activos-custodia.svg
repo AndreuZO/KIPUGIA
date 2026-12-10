@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 305" role="img" aria-labelledby="ti-art-title ti-art-desc">
+  <title id="ti-art-title">Identificación y custodia de activos TI</title>
+  <desc id="ti-art-desc">Un portátil ficticio se vincula a su registro de sede, custodio y estado, y a las etapas de identificación, preparación y devolución.</desc>
+  <defs>
+    <linearGradient id="ta-equipo" x2="100%" y2="100%"><stop stop-color="#52779C"/><stop offset=".45" stop-color="#174475"/><stop offset="1" stop-color="#0B3264"/></linearGradient>
+    <radialGradient id="ta-ground" cx=".35" cy=".38" r=".77"><stop stop-color="#174475"/><stop offset="1" stop-color="#071B49"/></radialGradient>
+  </defs>
+  <path d="M1 1h598v303H1Z" fill="url(#ta-ground)"/>
+  <g id="ta-activo">
+    <path d="M36 203h231l-17 19H49Z" fill="#071B49" opacity=".75"/>
+    <rect x="45" y="47" width="203" height="144" rx="8" fill="url(#ta-equipo)" stroke="#D3E4FF" stroke-opacity=".62"/>
+    <rect x="53" y="57" width="187" height="124" rx="4" fill="#071B49" stroke="#6E86AD"/>
+    <path d="M53 79h187" stroke="#435B80"/>
+    <circle cx="66" cy="68" r="2.6" fill="#00CBA5"/>
+    <path d="M74 68h30m6 0h15" stroke="#6E86AD"/>
+    <path id="ta-identificador" d="M65 92h163v75H65Z" fill="#174475" stroke="#52779C"/>
+    <path d="M74 101h52v54H74Z" fill="#EDF4FD"/>
+    <path d="M80 107h9v9h-9zm15 0h9v9h-9zm0 16h9v9h-9zm15-16h9v9h-9zm0 32h9v9h-9zm-30-16h9v9h-9zm0 16h9v9h-9zm15 0h9v9h-9zm15-16h5v5h-5z" fill="#071B49"/>
+    <text x="139" y="122" fill="#D3E4FF" font-size="13">Identificador</text>
+    <text x="139" y="145" fill="#FFFFFF" font-size="17" font-weight="700">EQ-DEMO</text>
+    <path d="M31 191h229l-13 12H44Z" fill="url(#ta-equipo)" stroke="#6E86AD"/>
+    <path d="M112 196h63" stroke="#00C7D9" stroke-width="1.6"/>
+  </g>
+  <g id="ta-ruta-custodia" fill="none" stroke-linejoin="round">
+    <path d="M247 126h29l21-21h17" stroke="#087BC1" stroke-width="6" opacity=".45"/>
+    <path id="ta-enlace" d="M247 126h29l21-21h17" stroke="#00C7D9" stroke-width="2"/>
+    <circle cx="276" cy="126" r="4" fill="#00CBA5"/>
+  </g>
+  <g id="ta-registro">
+    <path d="M320 43h224l22 18v156H320Z" fill="#071B49" stroke="#435B80"/>
+    <path d="M314 35h224l22 18v155H314Z" fill="#0B3264" stroke="#6E86AD"/>
+    <path d="M315 36h223l21 17m-245 23h246" fill="none" stroke="#6E86AD"/>
+    <text x="330" y="61" fill="#FFFFFF" font-size="18" font-weight="700">Registro de custodia</text>
+    <path d="M328 88h218v105H328Z" fill="#071B49" stroke="#435B80"/>
+    <path d="M328 123h218m-218 34h218m-148-69v105" stroke="#435B80"/>
+    <g fill="#D3E4FF" font-size="14">
+      <text x="337" y="111" font-size="13">Sede</text><text x="412" y="111">Sede de ejemplo</text>
+      <text x="337" y="145" font-size="13">Custodio</text><text x="412" y="145">Operador demo</text>
+      <text x="337" y="180" font-size="13">Estado</text>
+    </g>
+    <rect x="409" y="165" width="112" height="20" rx="3" fill="#174475" stroke="#00CBA5"/>
+    <text x="419" y="179" fill="#D3E4FF" font-size="13" font-weight="660">Preparado</text>
+  </g>
+  <g id="ta-estados" font-size="14" fill="#D3E4FF">
+    <path id="ta-progreso" d="M48 251h503" stroke="#6E86AD" stroke-width="1.5"/>
+    <path d="M48 251h244" stroke="#00C7D9" stroke-width="2"/>
+    <circle cx="48" cy="251" r="5" fill="#00CBA5"/><circle cx="292" cy="251" r="5" fill="#00C7D9"/><circle cx="551" cy="251" r="5" fill="#071B49" stroke="#6E86AD"/>
+    <text x="48" y="278">Identificación</text><text x="292" y="278" text-anchor="middle">Preparación</text>
+    <text x="551" y="278" text-anchor="end">Devolución</text>
+  </g>
+</svg>

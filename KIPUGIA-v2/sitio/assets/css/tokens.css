@@ -1,0 +1,62 @@
+@font-face {
+  font-family: Sora;
+  src: url("../fonts/sora.ttf") format("truetype");
+  font-weight: 100 800;
+  font-display: swap;
+}
+
+/* KIPUGIA · colores oficiales y roles semánticos */
+:root {
+  --brand-corporate-blue: #071B49;
+  --brand-technology-blue: #087BC1;
+  --brand-cyan: #00C7D9;
+  --brand-turquoise: #00CBA5;
+  --brand-white: #FFFFFF;
+  --font-brand: Sora, system-ui, sans-serif;
+
+  --surface-page: #F3F7FC;
+  --surface-card: var(--brand-white);
+  --surface-soft: #EDF4FD;
+  --surface-dark: var(--brand-corporate-blue);
+  --surface-dark-raised: #0B3264;
+  --surface-flow: #DBF8F5;
+  --surface-process: #E7EEF9;
+
+  --text-primary: var(--brand-corporate-blue);
+  --text-secondary: #415575;
+  --text-on-dark: var(--brand-white);
+  --text-muted-on-dark: #D3E4FF;
+  --text-link: #00629E;
+  --action: var(--brand-technology-blue);
+  --action-hover: var(--text-link);
+  --action-label: var(--brand-white);
+  --signal-hover: #8CF3F4;
+  --focus-on-light: var(--text-link);
+  --focus-on-dark: var(--brand-cyan);
+
+  --border-subtle: #CDDAEC;
+  --border-subtle-dark: #435B80;
+  --border-control-on-dark: #6E86AD;
+  --diagram-border-on-light: #52779C;
+  --diagram-line-on-dark: var(--border-control-on-dark);
+  --diagram-module: #174475;
+  --diagram-module-raised: #1F5380;
+  --diagram-active: var(--brand-cyan);
+  --diagram-complete: var(--brand-turquoise);
+
+  --gutter: clamp(20px, 5.55vw, 80px);
+  --content: 1280px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius: 4px;
+  --radius-panel: 6px;
+  --font-display: clamp(2.7rem, 5.2vw, 5.05rem);
+  --font-section: clamp(1.95rem, 3.4vw, 3.05rem);
+}

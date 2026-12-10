@@ -17,13 +17,10 @@ assets/js/modules/
   network.js               Red de nodos animada del hero (canvas)
   reveal.js                Animaciones al hacer scroll, títulos por palabra, contadores
   interactions.js          Tilt 3D en cards, botones magnéticos, línea del proceso
-  portfolio.js             Filtro de proyectos
-  form.js                  Validación del formulario de contacto
+  showcase.js              Industrias, integraciones y demostraciones
+  form.js                  Valida el formulario y abre WhatsApp
 assets/img/                Favicon; aquí van las imágenes reales
 ```
 
 ## Pendientes para producción
-- Reemplazar el isotipo placeholder (`<symbol id="kipugia-mark">` en `index.html` y `favicon.svg`) por el SVG oficial.
-- Reemplazar las imágenes de `picsum.photos` por las reales en `assets/img/`.
-- Cambiar textos lorem ipsum, correo, teléfono y número de WhatsApp (`wa.me/51900000000`).
-- Conectar el formulario a un backend (Formspree, EmailJS o API propia): hoy solo valida.
+- Guardar las consultas en un backend, si se necesita (hoy el formulario abre WhatsApp).

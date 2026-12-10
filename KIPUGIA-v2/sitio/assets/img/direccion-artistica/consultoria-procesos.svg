@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 305" role="img" aria-labelledby="cp-title cp-desc">
+  <title id="cp-title">Del análisis del proceso a su medición</title>
+  <desc id="cp-desc">La validación es el punto de espera entre la recepción y la ejecución. El tiempo de ciclo y el retrabajo se plantean como indicadores por medir.</desc>
+  <defs>
+    <linearGradient id="cp-paper" x2="0%" y2="100%"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDF4FD"/></linearGradient>
+  </defs>
+  <path d="M1 1h598v303H1Z" fill="#E7EEF9"/>
+  <g id="cp-mapa">
+    <text x="32" y="45" font-size="20" font-weight="700" fill="#071B49">Mapa del proceso</text>
+    <path d="M32 60h533" stroke="#52779C"/>
+    <path d="M166 142h45" id="cp-recorrido" fill="none"/>
+    <path d="M36 142h523" stroke="#52779C" stroke-width="1.7"/>
+    <path d="m187 136 9 6-9 6m178-12 9 6-9 6" stroke="#00629E" fill="none" stroke-width="2"/>
+    <path d="M38 95h134v86H38Zm179 0h134v86H217Zm179 0h169v86H396Z" fill="#52779C" opacity=".13"/>
+    <rect x="32" y="88" width="134" height="86" rx="3" fill="url(#cp-paper)" stroke="#52779C"/>
+    <rect x="211" y="88" id="cp-validacion" width="134" height="86" rx="3" fill="url(#cp-paper)" stroke="#087BC1" stroke-width="1.8"/>
+    <rect x="390" y="88" width="168" height="86" rx="3" fill="url(#cp-paper)" stroke="#52779C"/>
+    <path d="M32 120h134m45 0h134m45 0h168" stroke="#CDDAEC"/>
+    <g fill="#071B49" font-size="16" font-weight="690">
+      <text x="43" y="109">Recepción</text><text x="223" y="109">Validación</text><text x="403" y="109">Ejecución</text>
+    </g>
+    <g fill="none" stroke="#52779C">
+      <path d="M46 135h18v21H46Zm4 6h10m-10 5h7m172-6 6-6 6 6-6 6Zm0 10h12m168-15h22v20h-22Zm3 11 4 4 9-10"/>
+      <path d="M76 138h71m-71 12h53m123-12h73m-73 12h57m134-12h94m-94 12h74"/>
+    </g>
+  </g>
+  <g id="cp-hallazgo">
+    <path d="M278 174v50H194" id="cp-espera" fill="none" stroke="#00629E" stroke-width="1.65" stroke-dasharray="4 4"/>
+    <circle cx="278" cy="174" r="4.5" fill="#00C7D9" stroke="#00629E"/>
+    <g id="cp-nota">
+      <path d="M32 205h164v54H32Z" fill="#DBF8F5" stroke="#52779C"/>
+      <text x="46" y="228" fill="#071B49" font-size="15" font-weight="680">Punto de espera</text>
+      <text x="46" y="246" fill="#415575" font-size="13">Revisión del paso</text>
+    </g>
+  </g>
+  <g id="cp-indicadores">
+    <path d="M327 203h236v77H327Z" fill="#52779C" opacity=".15"/>
+    <path d="M321 197h237v77H321Z" fill="#071B49"/>
+    <text x="335" y="220" fill="#FFFFFF" font-size="14.5" font-weight="690">Indicadores por medir</text>
+    <path d="M321 229h237" stroke="#435B80"/>
+    <g fill="#D3E4FF" font-size="13"><text x="335" y="248">Tiempo de ciclo</text><text x="457" y="248">Retrabajo</text></g>
+    <path d="M335 257h99m23 0h84" stroke="#6E86AD"/>
+    <path d="M335 257h29m93 0h23" stroke="#00C7D9" stroke-width="2"/>
+  </g>
+</svg>
